@@ -10,10 +10,33 @@ document.addEventListener("DOMContentLoaded", function(e){
     menu1_2Slide();
     qnaToggle();
     applyStepTab();
+    /* 개인정보 처리방침 , 이용약관*/
+    privacyUsePopup();
 })
 document.addEventListener("scroll", function(){
     animationOnHandler();
 })
+
+
+const privacyUsePopup = () => {
+    $('.privacyPopupBtn').click(function(e){
+        e.preventDefault();
+        $('#privacyPopup').addClass('active');
+    })
+    $('.usePopupBtn').click(function(e){
+        e.preventDefault();
+        $('#usePopup').addClass('active');
+    })
+    $('.privacyPopup .contentWrap .titleBox .closeBtn').click(function(){
+        $('.privacyPopup').removeClass('active')
+    })
+    $('.privacyPopup').click(function(){
+        $('.privacyPopup').removeClass('active')
+    })
+    $('.privacyPopup .contentWrap').click(function(e){
+        e.stopPropagation()
+    })
+}
 
 const applyStepTab = () => {
     $('.sub.stepBox .apply_stepList .step1 .checkList label .textBox').click(function(){

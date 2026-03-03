@@ -480,7 +480,7 @@ footer .copy_right{ color: rgba(255,255,255,0.2); margin-top: 60px; font-size: 1
 }
 
 /* .main .phoneSection */
-.main .phoneSection{ padding-top: 38px; background: linear-gradient(101deg, rgba(195, 48, 39, 0.00) 46.6%, #C33027 97.9%), #222; }
+.main .phoneSection{ position: relative; overflow: hidden; padding-top: 38px; background: linear-gradient(101deg, rgba(195, 48, 39, 0.00) 46.6%, #C33027 97.9%), #222; }
 .main .phoneSection .inner{ display: flex; align-items: center; justify-content: space-between; }
 .main .phoneSection .mainSubTitle{ text-align: left; color: #fff; }
 .main .phoneSection .mainTitle{ text-align: left; color: #fff; }
@@ -1307,4 +1307,28 @@ footer .copy_right{ color: rgba(255,255,255,0.2); margin-top: 60px; font-size: 1
     .sub.menu4_1 .section02 .itemArti .itemList .item .contentDiv{ font-size: 14px; }
 }
     
+
+/* 개인정보처리방침 , 이용약관 팝업 */
+.privacyPopup{ 
+	position: fixed; background-color: rgba(0, 0, 0, 0.60); width: 100%; height: 100%; z-index: 99999; left: 0; top: 0; 
+	display: flex; align-items: center; justify-content: center; 
+	opacity: 0; visibility: hidden; transition: opacity 0.5s, visibility 0.5s;
+}
+.privacyPopup.active{ opacity : 1; visibility: visible; }
+.privacyPopup .inner{ max-width: 600px; }
+.privacyPopup .contentWrap{ background-color: #fff; padding: 40px 30px; }
+.privacyPopup .contentWrap .titleBox{ display: flex; justify-content: space-between; align-items: center; }
+.privacyPopup .contentWrap .titleBox span{ font-weight: 600; font-size: 24px;  }
+.privacyPopup .contentWrap .titleBox .closeBtn{ cursor: pointer;  }
+
+.privacyPopup .contentWrap .contentBox{ margin-top: 30px; background-color: #F7F7F7; padding: 30px; max-height: 60vh; overflow-y: scroll; }
+
+@media screen and (max-width: 650px) {
+	.privacyPopup .contentWrap{ padding: 30px 20px; }
+	.privacyPopup .contentWrap .titleBox span{ font-size: 18px; }
+	.privacyPopup .contentWrap .contentBox{ padding: 15px; margin-top: 20px; font-size: 14px; }
+}
+
+
+
 
