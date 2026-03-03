@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--스타일-->
+        <link rel="stylesheet" href="./style/default.css">
+        <link rel="stylesheet" href="./style/font.css">
+        <link rel="stylesheet" href="./style/style.css">
+        <link rel="stylesheet" href="./style/swiper.min.css">
+        <link rel="stylesheet" href="./style/animation.css">
+        <link rel="stylesheet" href="./style/customBoard.css">
+        <link rel="stylesheet" href="./style/insu.css">
+        <!--스크립트-->
+        <script type="text/javascript" src="./script/script.js"></script>
+        <script type="text/javascript" src="./script/swiper.min.js"></script>
+        <script type="text/javascript" src="./script/customBoard.js"></script>
+        <script type="text/javascript" src="./script/common_jp.js"></script>
+        <!--폰트-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!-- 헤더 시작 {-->
+        <header>
+            <section class="noticeArti">
+                <div class="inner">
+                    <div class="text">
+                        <a href="#">
+                            누구나 쉽게 법률 서비스를 이용할 수 있도록
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="header">
+                <div class="inner">
+                    <a href="./index.html">
+                        <img src="./img/common/logo.png" alt="구구로" class="logo"/>
+                    </a>
+                    <ul class="menuList">
+                        <li><a href="./menu1.html">99LAW</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu2.html">99내용증명</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu3.html">구구로 소송</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu4.html">99고소장</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu5.html">법률 플랫폼</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu6.html">고객센터</a></li>
+                        <li class="bar">/</li>
+                        <li>
+                            <!--로그인 상태면, mypage로 이동 -->
+                            <a href="./login.html">로그인</a>
+                            <!-- <a href="./mypage.html">마이페이지</a> -->
+                        </li> 
+                    </ul>
+                    <a href="./apply.html" class="applyBtn">상담하기</a>
+                    <button type="button" class="menuBtn">
+                        <img src="./img/common/menu_icon.png" alt="메뉴" class="icon" />
+                    </button>
+                </div>
+            </section>
+        </header>
+        <!-- } 헤더 끝 -->
+        <!-- 모바일 우측 메뉴 { -->
+            <section class="menuCloseBg"></section>
+            <section class="rightMenu">
+                <div class="btnWrap">
+                    <button type="button" class="closeBtn">
+                        <img src="./img/common/close-btn.png" alt="닫기" class="icon" />
+                    </button>
+                </div>
+                <ul class="memberInfo">
+                    <li><a href="./login.html">로그인</a></li>
+                    <!-- <li><a href="#">마이페이지</a></li> -->
+                    <li class="bar"></li>
+                    <li><a href="./signup.html">회원가입</a></li>
+                    <!-- <li><a href="#">로그아웃</a></li> -->
+                </ul>
+                <ul class="menuList">
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99LAW</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu1.html">99LAW 란 ?</a></li>
+                            <li><a href="./menu1_1.html">변호사 소개</a></li>
+                            <li><a href="./menu1_2.html">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99내용증명</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu2.html">비용안내</a></li>
+                            <li><a href="./menu2_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">구구로 소송</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu3.html">비용안내</a></li>
+                            <li><a href="./menu3_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99 고소장</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu4.html">비용안내</a></li>
+                            <li><a href="./menu4_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">법률 플랫폼</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu5.html">99LAW 법률정보</a></li>
+                            <li><a href="./menu5_1.html">법률 Q&A</a></li>
+                            <li><a href="./menu5_2.html">고객사례</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./menu6.html" class=""><div class="item"><div class="text">고객센터</div></div></a>
+                    </li>
+                </ul>
+            </section>
+        <!-- } 모바일 우측 메뉴 끝-->
+
+
+        <!-- 메인 시작 { -->
+            <main class="sec_top sub menu6 menu6Video">
+                <section class="subBannerSec">
+                    <div class="inner">
+                        <div class="textBox">
+                            <div class="underline">누구나 쉽게 <br class="moBr"/><b>법률 서비스를 이용할 수 있도록</b></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="subMenuSec">
+                    <div class="inner">
+                        <ul class="menuList">
+                            <li><a href="./menu6.html"><div class="item active">자주 묻는 질문 모음</div></a></li>
+                            <li><a href="./menu6_1.html"><div class="item">공지사항</div></a></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- 12/3 -->
+                <section class="menu6VideoSec">
+                    <div class="inner ani">
+                        <div class="videoContainer ani">
+                            <div class="videoTitleBox videoTitleBox1">
+                                <p class="videoTitle">
+                                    <span class="red">영상</span>
+                                    으로 쉽게 설명해 드릴게요.
+                                </p>
+                                <div class="lawInfoSearchBox">
+                                    <input type="text" required placeholder="궁금한점을 검색해 보세요." class=""/>
+                                    <button type="submit" class="searchBtn">
+                                        <img src="img/insu/menu5/search.png" alt="검색 아이콘">
+                                    </button>
+                                </div>
+                            </div>
+                            <ul class="videoUl">
+                                <li class="videoList">
+                                    <div class="videoBox">
+                                        <iframe 
+                                        width="560" height="315" 
+                                        src="https://www.youtube.com/embed/-V_aZpqTXdE?si=w-s8iBn4dNEBrubb" 
+                                        title="YouTube video player" frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                        </iframe>
+                                    </div>
+                                    <p class="videoText">99LAW 내용증명 이용영상</p>
+                                </li>
+                                <li class="videoList">
+                                    <div class="videoBox">
+                                        <iframe 
+                                        width="560" height="315" 
+                                        src="https://www.youtube.com/embed/-V_aZpqTXdE?si=w-s8iBn4dNEBrubb" 
+                                        title="YouTube video player" frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                        </iframe>
+                                    </div>
+                                    <p class="videoText">99LAW 내용증명 이용영상</p>
+                                </li>
+                                <li class="videoList">
+                                    <div class="videoBox">
+                                        <iframe 
+                                        width="560" height="315" 
+                                        src="https://www.youtube.com/embed/-V_aZpqTXdE?si=w-s8iBn4dNEBrubb" 
+                                        title="YouTube video player" frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                        </iframe>
+                                    </div>
+                                    <p class="videoText">99LAW 내용증명 이용영상</p>
+                                </li>
+                                <li class="videoList">
+                                    <div class="videoBox">
+                                        <iframe 
+                                        width="560" height="315" 
+                                        src="https://www.youtube.com/embed/-V_aZpqTXdE?si=w-s8iBn4dNEBrubb" 
+                                        title="YouTube video player" frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                        </iframe>
+                                    </div>
+                                    <p class="videoText">99LAW 내용증명 이용영상</p>
+                                </li>
+                                <li class="videoList">
+                                    <div class="videoBox">
+                                        <iframe 
+                                        width="560" height="315" 
+                                        src="https://www.youtube.com/embed/-V_aZpqTXdE?si=w-s8iBn4dNEBrubb" 
+                                        title="YouTube video player" frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                        </iframe>
+                                    </div>
+                                    <p class="videoText">99LAW 내용증명 이용영상</p>
+                                </li>
+                                <li class="videoList">
+                                    <div class="videoBox">
+                                        <iframe 
+                                        width="560" height="315" 
+                                        src="https://www.youtube.com/embed/-V_aZpqTXdE?si=w-s8iBn4dNEBrubb" 
+                                        title="YouTube video player" frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                        </iframe>
+                                    </div>
+                                    <p class="videoText">99LAW 내용증명 이용영상</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <section class="qnaSection ani">
+                            <div class="inner ani">
+                                <div class="videoTitleBox videoTitleBox2 ani">
+                                    <p class="videoTitle">
+                                        <span class="red">자주 묻는 질문 모음</span>
+                                        으로 바로 해결해 보세요.
+                                    </p>
+                                    <div class="lawInfoSearchBox">
+                                        <input type="text" required placeholder="궁금한점을 검색해 보세요." class=""/>
+                                        <button type="submit" class="searchBtn">
+                                            <img src="img/insu/menu5/search.png" alt="검색 아이콘">
+                                        </button>
+                                    </div>
+                                </div>
+    
+                                <ul class="qnaTabList">
+                                    <li><button type="button" class="item active">99 내용증명</button></li>
+                                    <li><button type="button" class="item">구구로 소송</button></li>
+                                    <li><button type="button" class="item">99 고소장</button></li>
+                                </ul>
+                                
+                                <p class="videoTitle videoTitleBox3 ani">
+                                    <span class="red">99 내용증명</span>
+                                    자주 묻는 질문
+                                </p>
+    
+                                <ul class="qnaTabContent">
+                                    <li class="active">
+                                        <ul class="commonQnaList">
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            내용증명은 어떤 효과가 있죠?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            간단한 사건의 대부분은 내용증명만으로 해결됩니다. 비싼 착수금을 내기 전에 내용증명부터 보내보세요.<br/>
+                                                            하지만 직접 작성해서 자신의 이름으로 보내기 보다는, 전문 변호사가 작성하고 변호사 이름으로 보내는 걸 추천드립니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            내용증명을 보내면 회신이 꼭 오나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            내용증명을 보내도 상대방의 회신이 없을 수 있습니다.<br/>
+                                                            이 경우에는 회신을 해달라고 내용증명을 재발송하거나, 아니면 소송을 하셔야 합니다.<br/><br/>
+                                                            
+                                                            하지만 그 다음 단계를 어떻게 결정해야 할지 고민이 되실 겁니다.<br/>
+                                                            그래서 99내용증명은 후속 상담(10분)을 무료로 진행하고 있습니다.<br/>
+                                                            한번 더 내용증명을 보내는 것이 좋을지,<br/>
+                                                            아니면 간단 소송으로 진행해야 하는 타이밍인지,<br/>
+                                                            10년 차 변호사가 알려드리겠습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            상대방의 주소는 모르는 경우는 어떻게 하죠?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            주소를 모르면 내용증명을 보낼 수 없습니다.<br/>
+                                                            주소를 모르는데 휴대폰 번호나 주민번호를 아는 경우에는 소송을 하셔야 상대방의 주소를 확인할 수 있습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            99내용증명, 정말 99,000원만 내면 되나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            상담비용 22,000원과 내용증명 작성 및 발송 비용 77,000원이 포함된 금액입니다.<br/>
+                                                            다만, ‘우편요금’은 우체국에 내는 비용으로 내용증명 작성 비용과 별도 입니다.<br/>
+                                                            1주소 당 5,000원의 추가 비용이 있습니다.<br/><br/>
+        
+                                                            만약 변호사 상담을 받고 내용증명 결정을 했으며 상대방 주소가 1곳이라면,<br/>
+                                                            99,000원 + 5,000원 = 104,000원 (부가세 별도)<br/>
+                                                            위 금액이 최종 금액입니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            만약 소송을 하게 되면 내용증명 비용 깎아 주시나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            구구로에서 소송을 진행하시면 내용증명 작성비용은 착수금에서 모두 공제해드립니다.
+                                                            구구로소송은 특정 간단 소송에 대해서 파격적으로 변호사 비용을 낮춘 서비스입니다. 자세한 내용이 궁금하다면 아래 링크를 클릭해 주세요.
+                                                            <구구로소송 페이지로 연결하는 버튼>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            내용증명 한 통으로 해결되면, 성공보수가 어떻게 되죠?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            99내용증명은 성공보수가 없습니다.
+                                                            일반적으로 변호사를 선임하시면 시작할 때 내는 ‘착수금’과 사건이 성공적으로 해결되었을 때 내는 ‘성공보수’가 있습니다.<br/>
+                                                            착수금은 업계 평균 500만 원정도 하고, 성공보수는 평균 10%정도입니다.<br/>
+                                                            만약 내가 상대방에게 6,000만 원을 받는다는 내용으로 승소하면 변호사에게 600만 원을 떼줘야 하죠.<br/><br/>
+                                                            
+                                                            하지만 99내용증명은 사건이 해결되었어도 변호사에게 추가 성공보수를 주실 필요가 없습니다.<br/>
+                                                            그렇기 때문에 소송을 해보기 전에, 꼭 내용증명부터 한 번 보내보시고 결정하시길 추천드리고 있습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            지역에 상관 없나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            전국 어디서나 비대면 서비스를 제공합니다.<br/>
+                                                            변호사 전화 상담 → 메일, 카카오톡 등으로 내용증명 초안 확인 → 내용증명 발송 후 진행 상황 실시간 알림(카카오 알림톡)<br/><br/>
+                                                            변호사 상담 10분으로는 아직 결정을 못 하겠어요.<br/><br/>
+                                                            추가 변호사 상담이 필요하신가요? 구구로 유료서비스 이용고객은 상담 15분 22,000원에 제공합니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            변호사 상담 10분으로는 아직 결정을 못 하겠어요.
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            전국 어디서나 비대면 서비스를 제공합니다.<br/>
+                                                            변호사 전화 상담 → 메일, 카카오톡 등으로 내용증명 초안 확인 → 내용증명 발송 후 진행 상황 실시간 알림(카카오 알림톡)<br/><br/>
+                                                            변호사 상담 10분으로는 아직 결정을 못 하겠어요.<br/><br/>
+                                                            추가 변호사 상담이 필요하신가요? 구구로 유료서비스 이용고객은 상담 15분 22,000원에 제공합니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="">
+                                        <ul class="commonQnaList">
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            모든 소송이 다 구구로 소송으로 가능한가요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            구구로 소송은 명도소송(주택,상가), 소액소송, 대여금 청구, 형사 판결이 있는 경우 손해배상 청구, 전세금 반환청구 등 전형화된 소송을 합리적인 가격에 해결해드리는 서비스입니다.<br/>
+                                                            상담을 통해서 구구로소송으로 진행가능한지 확인해드리도록 하겠습니다. 소송을 진행하게 되는 경우 소송비용에서 상담료는 공제해드립니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            착수금(수임료)만 내면 되나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            법원에 내는 인지료 등 소송비용이 10~50만 원정도 발생할 수 있습니다. 구구로의 수익과 무관한 법원에 내는 비용입니다.<br/>
+                                                            그 외 승소한 경우 성공보수가 발생할 수 있는데, 상대방에게 청구하므로 의뢰인이 내실 필요는 없습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            성공보수는 어떻게 되나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            성공보수는 앤드법률사무소에서 상대방에게 직접 청구합니다. 대법원규칙으로 정한 변호사보수를 상대방에게 직접 청구합니다. 의뢰인이 내시지 않아도 됩니다.<br/>
+                                                            그 외 다른 변호사사무실에서는 승소가 아닌 합의나 조정의 경우도 성공보수를 받지만, 구구로 소송은 승소 외의 경우에는 성공보수를 받지 않습니다. 의뢰인께서 성공보수의 부담없이 합의 등을 통해 송사를 빨리 마무리 지을 수 있도록 구구로는 최선을 다해서 노력하겠습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            상대방에게 소송비용을 받을 수 있나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            승소할 경우 소송비용(모든 비용은 아님, 대법원 규칙에서 정하는 비용 한도)을 상대방에게 청구할 수 있습니다.<br/><br/>
+                                                            단, 위 비용은 변호사비용은 성공보수조로 앤드법률사무소에서 직접 상대방에게 추심합니다.<br/><br/>
+                                                            구구로 소송은 소송비용 추심을 위한 소송비용 확정절차까지 추가비용 없이 진행해 드리고 있습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            전국 다 가능한가요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            구구로 소송의 전국서비스는 준비 중이며, 현재는 서울, 경기권만 가능합니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            소송은 얼마나 걸리나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            6~10개월정도 소요됩니다. 변호사의 노력과 무관하게 법원의 사정에 따라서 변동될 수 있으므로 1년 정도 걸린다고 생각하심이 좋습니다.<br/><br/>
+                                                            구구로 소송은 (1) 신속한 로켓 문서접수, (2) 실시간 알림톡 발송. (3) 법원에서 절차가 지연되는 경우 서면을 통해 신속진행 요청 등을 통하여 최대한 빠르게 소송이 진행될 수 있도록 도와 드릴것입니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            법원에 직접 출석해야 하나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            구구로 소송을 맡겨주신 이후에는 법원에 출석할 일이 전혀 없습니다.<br/><br/>
+                                                            예외적으로 판사님이 합의를 위하여 또는 실체적 진실의 확인을 위하여 간혹 당사자의 출석을 요청하시기도 하는데, 이러한 경우는 전체 소송의 5%도 되지 않습니다.<br/>
+                                                            이런 예외적인 경우 외에는 출석하시지 않아도 됩니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            계약 등을 위해 변호사 사무실에 방문해야 하나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            증거자료를 스캔해서 보내주실 수 있는 경우에는 계약서 작성 등이 모두 전자로 이루어지기 때문에 방문하실 필요가 없습니다.<br/><br/>
+                                                            스캔이 어려운 경우에만 증거자료 전달을 위하여 1회 정도만 방문하시면 됩니다.<br/><br/>
+                                                            구구로는 의뢰인이 불편함 없이 편리하게 소송을 끝낼 수 있도록 최선을 다하겠습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            변호사가 출석하지 않아 소송에 패소했다는 일도 있는데 출석 및 진행상황은 어떻게 확인하죠?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            구구로 소송은 재판 1주일 전에 제출할 서면을 보내드리고 출석할 변호사가 누군인지 알림톡을 통하여 알려드립니다.<br/>
+                                                            재판 후에도 변론에서 진행된 내용을 간단히 메모해서 알려드리고 있습니다.<br/>
+                                                            구구로 소송을 이용하신다면 실시간으로 재판 진행상황을 알림톡을 통하여 확인하실 수 있습니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            결제는 어떻게 하나요?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            개인/법인 신용카드, 계좌이체로 결제가 가능합니다. 홈페이지를 통한 간편결제도 가능합니다.
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            어떻게 진행되죠?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            전자위임계약을 체결하고 홈페이지에서 결제한 후 증거자료만 전달해주시면 그 이후부터는 구구로에서 알아서 진행합니다.<br/>
+                                                            사건의 접수부터 진행과정 모두 투명하게 공개하여 의뢰인이 신뢰하고 이용할 수 있습니다. 온라인으로 진행되며, 의뢰인이 사건의 진행 과정을 한눈에 확인할 수 있도록 합니다.<br/><br/>
+                                                            전화 하고 - 상담하고 - 수임료 결제하면 - 3일이내 소장(또는 답변서, 준비서면)제출 - 이후에는 구구로에서 알아서 진행!
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="">
+                                        <ul class="commonQnaList">
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            고소장을 내야하나, 신고만 하면 되는거 아닌가?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            중범죄가 아닌 경우 경찰이 수사하는 것에 한계가 있음. 당사자가 고소장에서 피해사실과 법리적인 해석을 잘 기재해줘야 원하는 결과를 이끌어 낼 수 있음. <br/>
+                                                            경우에 따라 경찰이 ‘고소장을 제출하시라’요구하는 경우도 많음
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            위임장제출하는 것과 안하는 것의 차이는?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            위임장을 내는 경우 수사기관에서 변호사에게 연락, 변호사의 도움을 지속적으로 받을 수 있음<br/>
+                                                            위임장을 넣지 않은 경우 고소장 작성만 변호사가 도와주는 것
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="item">
+                                                    <div class="qa_item q">
+                                                        <div class="text">
+                                                            입회는?
+                                                        </div>
+                                                        <button type="button" class="toggleBtn">
+                                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon" />
+                                                        </button>
+                                                    </div>
+                                                    <div class="qa_item a">
+                                                        <div class="text">
+                                                            간단한 사건의 경우, 변호사 입회가 비용대비 크게 도움 되지 않음. 고소장 작성과 상담 과정에서 진술해야될 방향을 잘 확인하고 그대로 본인이 잘 진술하시면 됨
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+        
+                            <div>
+                        </section>
+                    </div>
+                </section>
+
+
+                <section class="bottomCommonSec">
+                    <div class="inner">
+                        <div class="subContent">누구나 쉽게 법률 서비스를 이용할 수 있도록</div>
+                        <ul class="barBox">
+                            <div class="text1">최소비용으로<br/>99.9% 성공을</div>
+                            <div class="bar"></div>
+                            <div class="logoBox">
+                                <img src="./img/jiyeon/main/bottomCommonSec/logo.png" alt="99LAW" class="logo" />
+                                <a href="#" class="applyBtn">상담문의 바로가기</a>
+                            </div>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        <!-- } 메인 끝-->
+       
+
+        <!-- 푸터 시작 {-->
+            <footer>
+                <div class="inner">
+                    <ul class="layoutList">
+                        <li>
+                            <div class="companyName">99LAQ / 앤드법률사무소</div>
+                            <ul class="infoList">
+                                <li>서울특별시 강남구 삼성로 133길 15, 6층</li>
+                                <li>대표변호사 : 정하연</li>
+                                <li>사업자등록번호 000-00-00000</li>
+                            </ul>
+                            <ul class="popupList">
+                                <li><a href="#" class="privacyBtn">개인정보처리방침</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>문의하기</b> (월-금 19시 ~ 17시30분)</div>
+                            <ul class="iconList">
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/call_icon.png" alt="전화기" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/talk_icon.png" alt="카카오톡" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/chat_icon.png" alt="네이버톡" class="icon"/></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>공식채널</b></div>
+                            <ul class="iconList">
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/blog_icon.png" alt="네이버블로그" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/youtube_icon.png" alt="유튜브" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/insta_icon.png" alt="인스타그램" class="icon"/></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>MENU</b></div>
+                            <ul class="menuList">
+                                <li><a href="./menu1.html">99LAW</a></li>
+                                <li><a href="./menu2.html">99내용증명</a></li>
+                                <li><a href="./menu3.html">구구로 소송</a></li>
+                                <li><a href="./menu4.html">99고소장</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>Community</b></div>
+                            <ul class="menuList">
+                                <li><a href="#">고객사례</a></li>
+                                <li><a href="#">법률정보</a></li>
+                                <li><a href="#">법률 Q&A</a></li>
+                                <li><a href="#">무료양식</a></li>
+                                <li><a href="#">공지사항</a></li>
+                                <li><a href="#">자주하는질문</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="copy_right"> ⓒ99law. All rights reserved </div>
+                </div>
+            </footer>
+        <!-- } 푸터 끝-->
+    </body>
+</html>

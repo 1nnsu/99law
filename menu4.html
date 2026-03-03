@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--스타일-->
+        <link rel="stylesheet" href="./style/default.css">
+        <link rel="stylesheet" href="./style/font.css">
+        <link rel="stylesheet" href="./style/style.css">
+        <link rel="stylesheet" href="./style/swiper.min.css">
+        <link rel="stylesheet" href="./style/animation.css">
+        <link rel="stylesheet" href="./style/customBoard.css">
+        <link rel="stylesheet" href="./style/insu.css">
+        <!--스크립트-->
+        <script type="text/javascript" src="./script/script.js"></script>
+        <script type="text/javascript" src="./script/swiper.min.js"></script>
+        <script type="text/javascript" src="./script/customBoard.js"></script>
+        <script type="text/javascript" src="./script/common_jp.js"></script>
+        <!--폰트-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!-- 헤더 시작 {-->
+        <header>
+            <section class="noticeArti">
+                <div class="inner">
+                    <div class="text">
+                        <a href="#">
+                            변호사가 직접 쓰고 보내는 99,000원 내용증명 바로가기
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="header">
+                <div class="inner">
+                    <a href="./index.html">
+                        <img src="./img/common/logo.png" alt="구구로" class="logo"/>
+                    </a>
+                    <ul class="menuList">
+                        <li><a href="./menu1.html">99LAW</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu2.html">99내용증명</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu3.html">구구로 소송</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu4.html">99고소장</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu5.html">법률 플랫폼</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu6.html">고객센터</a></li>
+                        <li class="bar">/</li>
+                        <li>
+                            <!--로그인 상태면, mypage로 이동 -->
+                            <a href="./login.html">로그인</a>
+                            <!-- <a href="./mypage.html">마이페이지</a> -->
+                        </li> 
+                    </ul>
+                    <a href="./apply.html" class="applyBtn">상담하기</a>
+                    <button type="button" class="menuBtn">
+                        <img src="./img/common/menu_icon.png" alt="메뉴" class="icon" />
+                    </button>
+                </div>
+            </section>
+        </header>
+        <!-- } 헤더 끝 -->
+        <!-- 모바일 우측 메뉴 { -->
+            <section class="menuCloseBg"></section>
+            <section class="rightMenu">
+                <div class="btnWrap">
+                    <button type="button" class="closeBtn">
+                        <img src="./img/common/close-btn.png" alt="닫기" class="icon" />
+                    </button>
+                </div>
+                <ul class="memberInfo">
+                    <li><a href="./login.html">로그인</a></li>
+                    <!-- <li><a href="#">마이페이지</a></li> -->
+                    <li class="bar"></li>
+                    <li><a href="./signup.html">회원가입</a></li>
+                    <!-- <li><a href="#">로그아웃</a></li> -->
+                </ul>
+                <ul class="menuList">
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99LAW</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu1.html">99LAW 란 ?</a></li>
+                            <li><a href="./menu1_1.html">변호사 소개</a></li>
+                            <li><a href="./menu1_2.html">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99내용증명</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu2.html">비용안내</a></li>
+                            <li><a href="./menu2_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">구구로 소송</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu3.html">비용안내</a></li>
+                            <li><a href="./menu3_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99 고소장</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu4.html">비용안내</a></li>
+                            <li><a href="./menu4_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">법률 플랫폼</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu5.html">99LAW 법률정보</a></li>
+                            <li><a href="./menu5_1.html">법률 Q&A</a></li>
+                            <li><a href="./menu5_2.html">고객사례</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./menu6.html" class=""><div class="item"><div class="text">고객센터</div></div></a>
+                    </li>
+                </ul>
+            </section>
+        <!-- } 모바일 우측 메뉴 끝-->
+
+
+        <!-- 메인 시작 { -->
+            <main class="sec_top sub menu4 menu4_1">
+                <section class="subBannerSec">
+                    <div class="inner">
+                        <div class="textBox">
+                            신고하기 번거로워서 망설이셨나요?<br/>
+                            <div class="smallTextWrap">
+                                <span class="small">
+                                    생활 범죄를 보다 쉽게, 합리적인 가격으로 고소하세요.<br/>
+                                    <span class="underline">(199,000원 / 부가세 및 우편요금 별도)</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="subMenuSec">
+                    <div class="inner">
+                        <ul class="menuList">
+                            <li><a href="./menu4.html"><div class="item active">비용안내</div></a></li>
+                            <li><a href="./menu4_1.html"><div class="item ">이용방법</div></a></li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="section01 ani">
+                    <div class="inner">
+                        <p class="mainSubTitle">생활범죄 간단 고소</p>
+                        <p class="mainTitle"><span class="red">99고소장</span> <span class="blue">비용안내</span></p>
+                        <ul class="stepPriceList half3">
+                            <li>
+                                <div class="item">
+                                    <div class="title">1단계</div>
+                                    <div class="content">
+                                        <div class="contentWrap">
+                                            <p class="price"><span class="big">33,000</span> <span class="small">원</span></p>
+                                            <div class="text">상담하기</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="title">2단계</div>
+                                    <div class="content">
+                                        <div class="contentWrap">
+                                            <p class="price">고소장 작성 및<br/>제출</p>
+                                            <div class="priceBox mo">
+                                                <p class="moPrice blue"><b class="blue big">199,000</b>원</p>
+                                                <b class="subText">(부가세 및 인지송달료 별도)</b>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="title">3단계</div>
+                                    <div class="content">
+                                        <div class="contentWrap">
+                                            <p class="price">경찰조사 자문 및<br/>후속 대응</p>
+                                            <div class="priceBox mo">
+                                                <p class="moPrice blue"><b class="blue big">199,000</b>원</p>
+                                                <b class="subText">(부가세 및 인지송달료 별도)</b>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="stepPriceList half3">
+                            <li class="empty"></li>
+                            <li class="full">
+                                <div class="item2">
+                                    <img src="img/insu/menu2/stick.png" alt="가격 스틱" class="stick">
+                                    <div class="priceBox">
+                                        <div class="big">199,000</div> 원
+                                    </div>
+                                    <div class="gray">(부가세 및 인지송달료 별도)</div>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="subProduceBtnWrap">
+                            <a href="./apply.html" class="redBtn">상담신청</a>
+                        </div>
+                    </div>
+                </section>
+                <section class="section02 ani">
+                    <div class="inner">
+                        <article class="textArti">
+                            <div class="category">“신고하는 것도 어렵고 복잡해요”</div>
+                            <div class="title">
+                                99고소장은 일상에서 자주 <br class="type2"/>발생하는 범죄를<br/>
+                                <span class="blue">199,000원</span> 간편하게 <br class="type2"/>처리할 수 있도록 합니다.
+                            </div>
+                            <div class="subProduceBtnWrap">
+                                <a href="./apply_type2_step1.html" class="redBtn">99고소장 문의하기</a>
+                            </div>
+                        </article>
+                        <article class="itemArti">
+                            <ul class="itemList">
+                                <li>
+                                    <div class="item">
+                                        <div class="titleDiv">파격적인 비용</div>
+                                        <div class="contentDiv">
+                                            199,000원<br/>(부가세 별도)
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item">
+                                        <div class="titleDiv">전자보증서 제공</div>
+                                        <div class="contentDiv">
+                                            10년 경력 변호사가<br/>직접 작성
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item">
+                                        <div class="titleDiv">로켓 시스템</div>
+                                        <div class="contentDiv">
+                                            온라인 접수 후<br/>신속하게 고소장 작성
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item">
+                                        <div class="titleDiv">비대면 서비스</div>
+                                        <div class="contentDiv">
+                                            전국 어디서나 상담과<br/>고소장 작성 가능
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </article>
+                    </div>
+                </section>
+                <section class="subQnaSectionArti ani">
+                    <div class="inner">
+                        <p class="mainTitle"><span class="blue">자주 묻는 질문</span></p>
+                        <ul class="commonQnaList">
+                            <li>
+                                <div class="item">
+                                    <div class="qa_item q">
+                                        <div class="text">
+                                            고소장을 내야하나, 신고만 하면 되는거 아닌가?
+                                        </div>
+                                        <button type="button" class="toggleBtn">
+                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon">
+                                        </button>
+                                    </div>
+                                    <div class="qa_item a">
+                                        <div class="text">
+                                            중범죄가 아닌 경우 경찰이 수사하는 것에 한계가 있음. 당사자가 고소장에서 피해사실과 법리적인 해석을 잘 기재해줘야 원하는 결과를 이끌어 낼 수 있음. <br>
+                                            경우에 따라 경찰이 ‘고소장을 제출하시라’요구하는 경우도 많음
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="qa_item q">
+                                        <div class="text">
+                                            위임장제출하는 것과 안하는 것의 차이는?
+                                        </div>
+                                        <button type="button" class="toggleBtn">
+                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon">
+                                        </button>
+                                    </div>
+                                    <div class="qa_item a">
+                                        <div class="text">
+                                            위임장을 내는 경우 수사기관에서 변호사에게 연락, 변호사의 도움을 지속적으로 받을 수 있음<br>
+                                            위임장을 넣지 않은 경우 고소장 작성만 변호사가 도와주는 것
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="qa_item q">
+                                        <div class="text">
+                                            입회는?
+                                        </div>
+                                        <button type="button" class="toggleBtn">
+                                            <img src="./img/jiyeon/sub/apply/arrow.png" alt="화살표" class="icon">
+                                        </button>
+                                    </div>
+                                    <div class="qa_item a">
+                                        <div class="text">
+                                            간단한 사건의 경우, 변호사 입회가 비용대비 크게 도움 되지 않음. 고소장 작성과 상담 과정에서 진술해야될 방향을 잘 확인하고 그대로 본인이 잘 진술하시면 됨
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+
+                <section class="bottomCommonSec">
+                    <div class="inner">
+                        <div class="subContent">누구나 쉽게 법률 서비스를 이용할 수 있도록</div>
+                        <ul class="barBox">
+                            <div class="text1">최소비용으로<br/>99.9% 성공을</div>
+                            <div class="bar"></div>
+                            <div class="logoBox">
+                                <img src="./img/jiyeon/main/bottomCommonSec/logo.png" alt="99LAW" class="logo" />
+                                <a href="#" class="applyBtn">상담문의 바로가기</a>
+                            </div>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        <!-- } 메인 끝-->
+       
+
+        <!-- 푸터 시작 {-->
+            <footer>
+                <div class="inner">
+                    <ul class="layoutList">
+                        <li>
+                            <div class="companyName">99LAQ / 앤드법률사무소</div>
+                            <ul class="infoList">
+                                <li>서울특별시 강남구 삼성로 133길 15, 6층</li>
+                                <li>대표변호사 : 정하연</li>
+                                <li>사업자등록번호 000-00-00000</li>
+                            </ul>
+                            <ul class="popupList">
+                                <li><a href="#" class="privacyBtn">개인정보처리방침</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>문의하기</b> (월-금 19시 ~ 17시30분)</div>
+                            <ul class="iconList">
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/call_icon.png" alt="전화기" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/talk_icon.png" alt="카카오톡" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/chat_icon.png" alt="네이버톡" class="icon"/></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>공식채널</b></div>
+                            <ul class="iconList">
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/blog_icon.png" alt="네이버블로그" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/youtube_icon.png" alt="유튜브" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/insta_icon.png" alt="인스타그램" class="icon"/></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>MENU</b></div>
+                            <ul class="menuList">
+                                <li><a href="./menu1.html">99LAW</a></li>
+                                <li><a href="./menu2.html">99내용증명</a></li>
+                                <li><a href="./menu3.html">구구로 소송</a></li>
+                                <li><a href="./menu4.html">99고소장</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>Community</b></div>
+                            <ul class="menuList">
+                                <li><a href="#">고객사례</a></li>
+                                <li><a href="#">법률정보</a></li>
+                                <li><a href="#">법률 Q&A</a></li>
+                                <li><a href="#">무료양식</a></li>
+                                <li><a href="#">공지사항</a></li>
+                                <li><a href="#">자주하는질문</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="copy_right"> ⓒ99law. All rights reserved </div>
+                </div>
+            </footer>
+        <!-- } 푸터 끝-->
+    </body>
+</html>

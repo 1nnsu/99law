@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--스타일-->
+        <link rel="stylesheet" href="./style/default.css">
+        <link rel="stylesheet" href="./style/font.css">
+        <link rel="stylesheet" href="./style/style.css">
+        <link rel="stylesheet" href="./style/swiper.min.css">
+        <link rel="stylesheet" href="./style/animation.css">
+        <link rel="stylesheet" href="./style/customBoard.css">
+        <link rel="stylesheet" href="./style/insu.css">
+        <!--스크립트-->
+        <script type="text/javascript" src="./script/script.js"></script>
+        <script type="text/javascript" src="./script/swiper.min.js"></script>
+        <script type="text/javascript" src="./script/customBoard.js"></script>
+        <script type="text/javascript" src="./script/common_jp.js"></script>
+        <!--폰트-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!-- 헤더 시작 {-->
+        <header>
+            <section class="noticeArti">
+                <div class="inner">
+                    <div class="text">
+                        <a href="#">
+                            변호사가 직접 쓰고 보내는 99,000원 내용증명 바로가기
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="header">
+                <div class="inner">
+                    <a href="./index.html">
+                        <img src="./img/common/logo.png" alt="구구로" class="logo"/>
+                    </a>
+                    <ul class="menuList">
+                        <li><a href="./menu1.html">99LAW</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu2.html">99내용증명</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu3.html">구구로 소송</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu4.html">99고소장</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu5.html">법률 플랫폼</a></li>
+                        <li class="bar">/</li>
+                        <li><a href="./menu6.html">고객센터</a></li>
+                        <li class="bar">/</li>
+                        <li>
+                            <!--로그인 상태면, mypage로 이동 -->
+                            <a href="./login.html">로그인</a>
+                            <!-- <a href="./mypage.html">마이페이지</a> -->
+                        </li> 
+                    </ul>
+                    <a href="./apply.html" class="applyBtn">상담하기</a>
+                    <button type="button" class="menuBtn">
+                        <img src="./img/common/menu_icon.png" alt="메뉴" class="icon" />
+                    </button>
+                </div>
+            </section>
+        </header>
+        <!-- } 헤더 끝 -->
+        <!-- 모바일 우측 메뉴 { -->
+            <section class="menuCloseBg"></section>
+            <section class="rightMenu">
+                <div class="btnWrap">
+                    <button type="button" class="closeBtn">
+                        <img src="./img/common/close-btn.png" alt="닫기" class="icon" />
+                    </button>
+                </div>
+                <ul class="memberInfo">
+                    <li><a href="./login.html">로그인</a></li>
+                    <!-- <li><a href="#">마이페이지</a></li> -->
+                    <li class="bar"></li>
+                    <li><a href="./signup.html">회원가입</a></li>
+                    <!-- <li><a href="#">로그아웃</a></li> -->
+                </ul>
+                <ul class="menuList">
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99LAW</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu1.html">99LAW 란 ?</a></li>
+                            <li><a href="./menu1_1.html">변호사 소개</a></li>
+                            <li><a href="./menu1_2.html">오시는 길</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99내용증명</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu2.html">비용안내</a></li>
+                            <li><a href="./menu2_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">구구로 소송</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu3.html">비용안내</a></li>
+                            <li><a href="./menu3_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">99 고소장</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu4.html">비용안내</a></li>
+                            <li><a href="./menu4_1.html">이용방법</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="slideBtn"><div class="item"><div class="text">법률 플랫폼</div> <img src="./img/common/toggle_arrow.png" alt="화살표" class="icon"/></div></a>
+                        <ul class="subMenu">
+                            <li><a href="./menu5.html">99LAW 법률정보</a></li>
+                            <li><a href="./menu5_1.html">법률 Q&A</a></li>
+                            <li><a href="./menu5_2.html">고객사례</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./menu6.html" class=""><div class="item"><div class="text">고객센터</div></div></a>
+                    </li>
+                </ul>
+            </section>
+        <!-- } 모바일 우측 메뉴 끝-->
+
+
+        <!-- 메인 시작 { -->
+            <main class="sec_top sub menu1 menu1_1">
+                <section class="subBannerSec">
+                    <div class="inner">
+                        <div class="textBox">
+                            <div class="underline">누구나 쉽게 <br class="moBr"/><b>법률 서비스를 이용할 수 있도록</b></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="subMenuSec">
+                    <div class="inner">
+                        <ul class="menuList">
+                            <li><a href="./menu1.html"><div class="item active">99LAW란?</div></a></li>
+                            <li><a href="./menu1_2.html"><div class="item">변호사 소개</div></a></li>
+                            <li><a href="./menu1_3.html"><div class="item">오시는 길</div></a></li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="section1 ani">
+                    <div class="inner">
+                        <div class="redText">99LAW</div>
+                        <div class="text">누구에게나 법률 서비스가 필요한 순간이 옵니다. <br/>하지만 지금 변호사 업계에는 거품이 너무 많습니다.</div>
+                        <div class="rightText">
+                            그래서 거품을 확 걷어냈습니다.<br/>
+                            누구나 쉽게 법률 서비스를 이용할 수 있도록,<br/>
+                            그 첫 걸음을 <span class="red">99LAW</span>가 시작하겠습니다.
+                        </div>
+                    </div>
+                </section>
+                <section class="section2 ani">
+                    <div class="inner">
+                        <img src="./img/jiyeon/sub/menu1_1/img1.png" alt="이미지" class="img" />
+                    </div>
+                </section>
+                <section class="section3 ani">
+                    <div class="inner">
+                        <div class="title">99LAW <span class="red">차별성</span></div>
+                        <div class="whiteBox">
+                            <div class="halfBox">
+                                <div class="leftBox boxWrap">
+                                    <div class="box box1">타사 서비스</div>
+                                    <div class="box box2">내용증명 평균 50만 원</div>
+                                    <div class="box box2">민사소송 착수금 500만 원<br/>성공보수 10%</div>
+                                    <div class="box box2">형사 고소장 작성 OO만 원</div>
+                                </div>
+                                <div class="arrow boxWrap">
+                                    <div class="box box1"></div>
+                                    <div class="box box2"><img src="./img/jiyeon/sub/menu1_1/right_arrow.png" alt="화살표" class="icon"></div>
+                                    <div class="box box2"><img src="./img/jiyeon/sub/menu1_1/right_arrow.png" alt="화살표" class="icon"></div>
+                                    <div class="box box2"><img src="./img/jiyeon/sub/menu1_1/right_arrow.png" alt="화살표" class="icon"></div>
+                                </div>
+                                <div class="rightBox boxWrap">
+                                    <div class="box box1"><img src="./img/jiyeon/sub/menu1_1/logo.png" alt="99로우" class="logo"></div>
+                                    <div class="box box2">99내용증명 : 99,000원</div>
+                                    <div class="box box2">구구로 소송 착수금 120만 원<br/>추가 성공보수 없음 (특정사건만)</div>
+                                    <div class="box box2">99고소장 : 199,000원</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="section4 bg1 ani">
+                    <div class="inner">
+                        <div class="title">99 내용증명</div>
+                        <div class="content">
+                            99내용증명은 구구로가 제공하는 대표적인 법률 서비스로, 복잡한 법적 문제를 사전에 예방하고, <br class="moNone"/>
+                            분쟁의 초기 단계에서 간단하고 저렴한 비용으로 해결할 수 있도록 돕는 법률 서비스입니다.<br/><br/>
+                             
+                            구구로의 99내용증명은 기존의 복잡하고 높은 법률 비용의 장벽을 허물고, 누구나 쉽고 편리하게 <br class="moNone"/>
+                            변호사 작성 내용증명을 이용할 수 있습니다.<br/><br/>
+                             
+                            99내용증명은 변호사가 직접 작성하여 발송하는 법적 효력을 갖춘 문서입니다. <br class="moNone"/>
+                            이 문서를 통해 상대방에게 법적 경고를 보내거나 계약 이행을 요청하는 등 다양한 상황에 대응할 수 있습니다.<br/><br/>
+                             
+                            단순히 의사를 전달하는 것이 아닌, 법적 책임을 명확히 하기 때문에 상대방의 입장에서도<br class="moNone"/>
+                            이를 가볍게 넘길 수 없습니다.
+                        </div>
+                        <div class="profileBox">
+                            <div class="infoDiv">
+                                <div class="circle img1"></div>
+                                <div class="text">99LAW 정하연 대표 변호사</div>
+                            </div>
+                            <a href="#" class="linkBtn">
+                                99내용증명 바로가기 
+                                <img src="./img/jiyeon/sub/menu1_1/link_arrow.png" alt="화살표" class="arrow" />
+                            </a>
+
+                        </div>
+                    </div>
+                </section>
+                <section class="section4 bg2 ani">
+                    <div class="inner">
+                        <div class="title">구구로소송</div>
+                        <div class="content">
+                            <b>
+                                구구로 소송은 <span class="red">명도소송(주택,상가), 대여금 청구, 형사 판결이 있는 경우 손해배상 청구, 전세금 반환청구</span> 등 <br class="moNone"/>
+                                일상에서 자주 발생하는 법적 문제를 합리적인 비용으로 해결해드리는 서비스입니다.<br class="moNone"/>
+                                일반 소송처럼 복잡한 절차와 높은 비용 부담 없이, 생활 속 분쟁을 실질적으로 해결할 수 있도록 최적화된 법률 지원을 제공합니다.<br/><br/>
+                            </b>
+                            <span class="small">
+                                <div class="labelBox">
+                                    <div class="label">합리적인 착수금: </div>
+                                    <div class="text"> 일반 소송의 평균 착수금인 수백만 원 대신, 부담 없는 비용으로 소송을 시작할 수 있습니다.</div>
+                                </div>
+                                <div class="labelBox">
+                                    <div class="label">의뢰인이 추가로 지급하지 않아 되는 성공보수: </div>
+                                    <div class="text"> 
+                                        성공보수는 상대방으로부터 받을 수 있는 변호사보수만 받습니다. <br/>
+                                        의뢰인은 착수금 외에 더 추가로 성공보수 내시지 않아도 됩니다. <br/>
+                                        초기 비용만으로 소송을 진행하므로, 예측 가능한 비용 관리가 가능합니다.
+                                    </div>
+                                </div>
+                                <div class="labelBox">
+                                    <div class="label">비대면 진행: </div>
+                                    <div class="text"> 
+                                        전국 어디서나 비대면으로 간편하게 소송을 진행할 수 있어, 시간과 장소에 구애받지 않고 법률 서비스를 이용할 수 있습니다. <br class="moNone"/>
+                                        (현재 수도권 지역만 이용 가능)
+                                    </div>
+                                </div>
+                            </span>
+                        </div>
+                        <div class="profileBox">
+                            <div class="infoDiv">
+                                <div class="circle img1"></div>
+                                <div class="text">99LAW 정하연 대표 변호사</div>
+                            </div>
+                            <a href="#" class="linkBtn red">
+                                구구로소송 바로가기
+                                <img src="./img/jiyeon/sub/menu1_1/link_arrow.png" alt="화살표" class="arrow" />
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="section4 bg3 ani">
+                    <div class="inner">
+                        <div class="title">99고소장</div>
+                        <div class="content">
+                            99고소장은 일상에서 자주 발생하지만 신고와 고소가 번거로워 대응하지 못했던 생활 범죄를 보다, 합리적인 가격 199,000원<br class="moBr"/>(부가세, 우편요금 별도)에 간편하게 처리할 수 있도록 해줍니다.<br/><br/>
+                            <div class="labelBox">
+                                <div class="text"> - 변호사가 직접 작성: 10년 이상의 경험을 가진 변호사가 직접 사건에 맞춤형 고소장을 작성하여, 법적 효력과 신뢰도가 높습니다. 전자보증서 제공</div>
+                            </div>
+                            <div class="labelBox">
+                                <div class="text"> - 간편한 절차: 온라인 접수 후 변호사와의 상담을 통해 신속하게 고소장을 작성하고 제출합니다.</div>
+                            </div>
+                            <div class="labelBox">
+                                <div class="text">- 합리적인 비용: 비싼 변호사 선임 비용 없이, 부담 없는 가격으로 고소장을 작성할 수 있습니다.</div>
+                            </div>
+                            <div class="labelBox">
+                                <div class="text">-비대면 서비스: 전국 어디서나 비대면으로 상담과 고소장 작성이 가능하여, 시간과 장소의 제약 없이 법적 대응이 가능합니다.</div>
+                            </div>
+                        </div>
+                        <div class="profileBox">
+                            <div class="infoDiv">
+                                <div class="circle img1"></div>
+                                <div class="text">99LAW 정하연 대표 변호사</div>
+                            </div>
+                            <a href="#" class="linkBtn">
+                                99고소장 바로가기 
+                                <img src="./img/jiyeon/sub/menu1_1/link_arrow.png" alt="화살표" class="arrow" />
+                            </a>
+
+                        </div>
+                    </div>
+                </section>
+                <section class="bottomCommonSec">
+                    <div class="inner">
+                        <div class="subContent">누구나 쉽게 법률 서비스를 이용할 수 있도록</div>
+                        <ul class="barBox">
+                            <div class="text1">최소비용으로<br/>99.9% 성공을</div>
+                            <div class="bar"></div>
+                            <div class="logoBox">
+                                <img src="./img/jiyeon/main/bottomCommonSec/logo.png" alt="99LAW" class="logo" />
+                                <a href="#" class="applyBtn">상담문의 바로가기</a>
+                            </div>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        <!-- } 메인 끝-->
+       
+
+        <!-- 푸터 시작 {-->
+            <footer>
+                <div class="inner">
+                    <ul class="layoutList">
+                        <li>
+                            <div class="companyName">99LAQ / 앤드법률사무소</div>
+                            <ul class="infoList">
+                                <li>서울특별시 강남구 삼성로 133길 15, 6층</li>
+                                <li>대표변호사 : 정하연</li>
+                                <li>사업자등록번호 000-00-00000</li>
+                            </ul>
+                            <ul class="popupList">
+                                <li><a href="#" class="privacyBtn">개인정보처리방침</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>문의하기</b> (월-금 19시 ~ 17시30분)</div>
+                            <ul class="iconList">
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/call_icon.png" alt="전화기" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/talk_icon.png" alt="카카오톡" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/chat_icon.png" alt="네이버톡" class="icon"/></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>공식채널</b></div>
+                            <ul class="iconList">
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/blog_icon.png" alt="네이버블로그" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/youtube_icon.png" alt="유튜브" class="icon"/></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><img src="./img/jiyeon/footer/insta_icon.png" alt="인스타그램" class="icon"/></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>MENU</b></div>
+                            <ul class="menuList">
+                                <li><a href="./menu1.html">99LAW</a></li>
+                                <li><a href="./menu2.html">99내용증명</a></li>
+                                <li><a href="./menu3.html">구구로 소송</a></li>
+                                <li><a href="./menu4.html">99고소장</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <div class="footerTitle"><b>Community</b></div>
+                            <ul class="menuList">
+                                <li><a href="#">고객사례</a></li>
+                                <li><a href="#">법률정보</a></li>
+                                <li><a href="#">법률 Q&A</a></li>
+                                <li><a href="#">무료양식</a></li>
+                                <li><a href="#">공지사항</a></li>
+                                <li><a href="#">자주하는질문</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="copy_right"> ⓒ99law. All rights reserved </div>
+                </div>
+            </footer>
+        <!-- } 푸터 끝-->
+    </body>
+</html>

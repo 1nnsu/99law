@@ -1,0 +1,186 @@
+@charset "utf-8";
+
+/*  */
+@keyframes fadeIn {
+    0% {transform: translate3d(0px, 30px, 0px); }
+    100% { opacity: 1; transform: translate3d(0px, 0px, 0px); }
+}
+@keyframes fadeInRight {
+    0% { opacity: 0; transform: translate3d(30px, 0, 0px); }
+    100% { opacity: 1; transform: translate3d(0px, 0px, 0px); }
+}
+@keyframes fadeInLeft {
+    0% { opacity: 0; transform: translate3d(-30px, 0, 0px); }
+    100% { opacity: 1; transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes scale {
+    0% { opacity: 0; transform: scale(.2); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes showHide {
+    0%, 100% { opacity: 0; } 
+    50% { opacity: 1; } 
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* 메인페이지 index.html */
+
+/* .main .bannerArti .inner { opacity: 0;} */
+.main .bannerArti .inner { opacity: 0;}
+.main .bannerArti.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .memberDiv .inner { opacity: 0;}
+.main .memberDiv.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .worryArti .inner { opacity: 0;}
+.main .worryArti.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .tabContent .inner { opacity: 0;}
+.main .tabContent.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .helpArti .inner { opacity: 0;}
+.main .helpArti.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .systemArti .inner { opacity: 0;}
+.main .systemArti.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .disputeArti .inner { opacity: 0;}
+.main .disputeArti.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .phoneSection .inner { opacity: 0;}
+.main .phoneSection.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .festSection .inner { opacity: 0;}
+.main .festSection.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .festSection .inner { opacity: 0;}
+.main .festSection.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.main .helpArti .inner { opacity: 0;}
+.main .helpArti.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+
+/* 메인페이지 menu1.html,menu1_2.html */
+main.menu1_1 .section1 .inner { opacity: 0;}
+main.menu1_1 .section1.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu1_2 .section1 .inner { opacity: 0;}
+main.menu1_2 .section1.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu1 .section2 .inner { opacity: 0;}
+main.menu1 .section2.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu1 .section3 .inner { opacity: 0;}
+main.menu1 .section3.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu1 .section4.bg1 .inner { opacity: 0;}
+main.menu1 .section4.bg1.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu1 .section4.bg2 .inner { opacity: 0;}
+main.menu1 .section4.bg2.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu1 .section4.bg3 .inner { opacity: 0;}
+main.menu1 .section4.bg3.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+/* 메인페이지 menu1_3.html */
+main.menu1 .menu1_3Guide .inner { opacity: 0;}
+main.menu1 .menu1_3Guide.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+/* 메인페이지 menu2.html */
+
+main.menu2_0 .menu2Part1 .inner { opacity: 0;}
+main.menu2_0 .menu2Part1.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+
+main.menu2_0 .stepPriceList .item { opacity: 0;}
+main.menu2_0 .stepPriceList.on .item { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu2_0 .stepPriceList2 .item2 { opacity: 0;}
+main.menu2_0 .stepPriceList2.on .item2 { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu2_0 .btnApply { opacity: 0;}
+main.menu2_0 .btnApply.on { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu2_0 .menu2Part2 .inner{ opacity: 0;}
+main.menu2_0 .menu2Part2.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu2 .qnaSection .inner{ opacity: 0;}
+main.menu2 .qnaSection.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+/* 메인페이지 menu2_1.html */
+
+main.menu2_1 .section01 .inner { opacity: 0;}
+main.menu2_1 .section01.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu2_1 .subProduceBtnWrap { opacity: 0;}
+main.menu2_1 .subProduceBtnWrap.on  { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu2_1 .yearSection .itemList { opacity: 0;}
+main.menu2_1 .yearSection.on .itemList { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+main.menu2_1 .subQnaSectionArti .inner { opacity: 0;}
+main.menu2_1 .subQnaSectionArti.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.sub .yearSection .stepListBox .itemList > li{ opacity: 0; }
+.sub .yearSection .stepListBox .itemList > li.on{ animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+/* 메인페이지 menu3.html */
+.sub.menu3_0 .menu2Charge .inner { opacity: 0; }
+.sub.menu3_0 .menu2Charge.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.menu2.sub.menu3_0 article.menu2Part2 { opacity: 0; }
+.menu2.sub.menu3_0 article.menu2Part2.on { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.menu2.sub .subQnaSectionArti { opacity: 0; }
+.menu2.sub .subQnaSectionArti.on { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.sub.menu3_1 .section01 .inner { opacity: 0; }
+.sub.menu3_1 .section01 .inner.on {  animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.sub .subQnaSectionArti { opacity: 0; }
+.sub .subQnaSectionArti.on { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+/* 메인페이지 menu4.html */
+.sub.menu4_1 .section01 .inner { opacity: 0; }
+.sub.menu4_1 .section01.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.sub.menu4_1 .section02 .inner { opacity: 0; }
+.sub.menu4_1 .section02.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.menu2.sub .menu2Charge .inner { opacity: 0;  }
+.menu2.sub .menu2Charge.on .inner { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running;  }
+
+.sub.menu4_2 .section3 {  opacity: 0; }
+.sub.menu4_2 .section3.on {  animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+
+/* 메인페이지 menu5.html */
+.menu5.sub section.lawInfo .inner form { opacity: 0; }
+.menu5.sub section.lawInfo .inner.on form { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+.menu5.sub section.lawInfo .inner .menuBox { opacity: 0; }
+.menu5.sub section.lawInfo .inner.on .menuBox { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.menu5.sub section.lawInfo .inner .lawInfoList { opacity: 0; }
+.menu5.sub section.lawInfo .inner.on .lawInfoList { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+.menu5.sub section.menu5QnA .menu5QnAUl  { opacity: 0; }
+.menu5.sub section.menu5QnA.on .menu5QnAUl { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+
+
+
+/* 메인페이지 menu6.html */
+.menu6Video.sub .menu6VideoSec .inner { opacity: 0; }
+.menu6Video.sub .menu6VideoSec .inner.on { animation: fadeIn 0.6s ease-in-out .1s 1 forwards running; }
+
+
+
+/* 메인페이지 menu2_1.html */
+/* 메인페이지 menu2_1.html */
+/* 메인페이지 menu2_1.html */

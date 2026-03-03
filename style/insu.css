@@ -1,0 +1,891 @@
+@charset "utf-8";
+
+/* size */
+@media screen and (max-width: 1250px) { } /* tablet */
+@media screen and (max-width: 650px) { } /* mobile */
+
+/* insu default  */
+.en { font-family: 'Gmarket Sans';}
+.inner {  }
+
+/* 로그인 11/28 1700 */
+main.sub.login { background: url(../img/insu/login/1.loginHome/loginBg.png) no-repeat center / cover; color: #fff; }
+.sub.login br {display: none;}
+.sub.login section.loginHome { padding: 230px 0 80px;  color: #fff;}
+.sub.login .loginHomeTitle { word-break: keep-all; width: fit-content; margin: 0 auto; font-size: 32px;}
+.sub.login p.loginHome span {  font-weight: 600; }
+.sub.login .loginHomeLine { margin: 10px 0 20px; width: 100%; height: 4px; background: linear-gradient(270deg, rgba(63, 96, 137, 0.00) 0%, #3F6089 100%), #C32F22;}
+.sub.login .loginHomeForm { border-radius: 20px; max-width: 600px; margin: 0 auto; padding: 50px 60px 30px; background: #fff;}
+
+.sub.login .loginHomeFormTitleBox { display: flex; flex-direction: column; justify-content: center; }
+.sub.login p.loginHomeFormTitle { font-size: 23px; font-weight: 700; color: #222; }
+.sub.login p.loginHomeFormSubTitle { font-size: 18px; font-weight: 500; color: #7F7F7F;}
+
+.sub.login .loginHomeSns {  }
+.sub.login .loginHomeSnsBox { color: #3A2929; margin: 20px 0 25px; }
+.sub.login .kakaoText {  width: 100%; color: #3A2929; padding: 15px 0; font-size: 18px;  border-radius: 10px; text-align: center;}
+.sub.login .naverText { width: 100%; color: #fff; padding: 15px 0; font-size: 18px; border-radius: 10px; text-align: center;}
+.sub.login .kakaoBox { position: relative; z-index: 2; background: url('../img/insu/login/1.loginHome/kakao.png') no-repeat 3% center / 4% ,#FFEB02 ; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; position: relative;}
+.sub.login .naverBox { background: url('../img/insu/login/1.loginHome/naver.png') no-repeat 3% center / 4% ,#27D34A; ; display: flex; align-items: center; justify-content: center; position: relative; border-radius: 10px; }
+.sub.login .orBox { width: 100%; display: flex; align-items: center; justify-content: center; color: #7F7F7F; font-size: 18px; font-weight: 500; }
+.sub.login .orline { width: 200px; height: 1px; display: block; background: #7F7F7F; }
+.sub.login .orText { padding: 0 20px; }
+
+.sub.login .formList { flex-wrap: nowrap; display: block; }
+.sub.login .formList .label {font-size: 14px; color: #71717A; }
+.sub.login .showhideBtn{ border: none; background-color: transparent; }
+.sub.login .textBox { color: #71717A;}
+.sub.login span.loginblue { color: #0070F0; }
+.sub.login .formList > li.half { width: 100%; }
+.sub.login .loginHomeJoin {  color: #71717A; }
+.sub.login .loginHomeJoinUl { display: flex; align-items: center; justify-content: center; color: #71717A; gap: 20px; font-weight: 500; }
+.loginBtn {width: 100%; display: flex; justify-content: center; align-items: center; background: #2A4E7B;  border: none; color: #fff; padding: 15px 0; margin: 0 auto; border-radius: 10px;  margin: 20px 0;}
+.sub.login .ipt { border: none; color: #222;  }
+.sub.login .ipt1 { border: none; border-bottom: 1px solid #D4D4D8; }
+
+.sub.login .formList .iptBox2 { display: flex; align-items: center; border-bottom: 1px solid #D4D4D8; }
+.sub.login .iptBox2 .view1 { cursor: pointer; display: ; }
+
+/* 패스워드 */
+.sub.login .view2 { display: none; }
+.sub.login .showhideBtn.hide .view1{ display: none; }
+.sub.login .showhideBtn.hide .view2{ display: block; }
+
+.agreeCheckDiv label input[type="checkbox"] + .textBox {  color: #222;}
+
+/* agree 통합수정 */
+.sub.login .agreeCheckDiv
+.sub.signup1 .agreeCheckDiv {font-size: 14px; }
+
+.sub.login .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before,
+.sub.signup1 .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before
+    { background-image: url(../img/common/checkbox2.png); }
+
+.sub.login .agreeCheckDiv label input[type="checkbox"] + .textBox::before,
+.sub.signup1 .agreeCheckDiv label input[type="checkbox"] + .textBox::before
+    { border-radius: 4px; }
+
+.sub.login .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before,
+.sub.signup1 .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before,
+.sub.signup2 .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before,
+.sub.edit .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before
+    { background-image: url('../img/insu/login/1.loginHome/check_icon.png'); border-color: #0070F0; background-size: 76%; }
+
+.sub.login .agreeCheckDiv label input[type="checkbox"] + .textBox::before,
+.sub.signup1 .agreeCheckDiv label input[type="checkbox"] + .textBox::before,
+.sub.signup2 .agreeCheckDiv label input[type="checkbox"] + .textBox::before,
+.sub.edit .agreeCheckDiv label input[type="checkbox"] + .textBox::before
+    {width: 20px; height: 20px;}
+
+
+@media screen and (max-width: 720px) {
+    .sub.login .loginHomeTitle { font-size: 24px;}
+    .sub.login p.loginHomeFormTitle { font-size: 20px;}
+    .sub.login p.loginHomeFormSubTitle { font-size: 16px; }
+    .sub.login .loginHomeForm {  padding: 50px 60px; }
+    .sub.login .kakaoText,
+    .sub.login .naverText { font-size: 16px; }
+    .sub.login .orText { font-size: 16px;}
+    .sub.login .loginHomeJoin { font-size: 14px; }
+    .sub.login section.loginHome { padding: 30vw 0 80px; }
+}
+@media screen and (max-width: 650px) {
+    .sub.login .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before, .sub.signup1 .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before, .sub.signup2 .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before, .sub.edit .agreeCheckDiv label input[type="checkbox"]:checked + .textBox::before{ width: 15px; height: 15px; }
+}
+@media screen and (max-width: 500px) {
+    .sub.login .loginHome {  max-width: 500px;}
+    .sub.login .loginHomeTitle { font-size: 18px;}
+    .sub.login p.loginHomeFormTitle { font-size: 18px;}
+    .sub.login p.loginHomeFormSubTitle { font-size: 14px; }
+    .sub.login .loginHomeForm {  padding: 30px 20px; }
+    .sub.login .loginHomeTitle .loginHome {
+        text-align: center;
+    }
+    .sub.login .kakaoText,
+    .sub.login .naverText { width: 90%; font-size: 14px; padding: 12px 0; }
+    .sub.login .orText { font-size: 14px;}
+    .sub.login .loginHomeJoin { font-size: 14px; }
+    .sub.login br {display: block; text-align: center;}
+    .sub.login .loginHomeLine { height: 2px; margin: 10px 0;}
+    .sub.login .loginHomeFormTitleBox { text-align: center; }
+    .loginBtn { width: 90%; font-size: 14px; margin: 15px auto; padding: 12px 0;}
+
+    
+    /* @@@ agree 통합수정 */
+    .sub.login .agreeCheckDiv label input[type="checkbox"] + .textBox {font-size: 12px;}
+
+}
+
+/* signup1.html signup1 */
+main.sub.signup { color: #222;}
+.sub.signup1 .step1Sec {  padding: 180px 0 80px; } 
+.sub.signup1 .step1Container {  max-width: 400px; margin: 0 auto; } 
+.sub.signup1 .stepTitleBox { color: #222; text-align: center;  } 
+.sub.signup1 .stepTitle { font-size: 20px; margin-bottom: 5px; font-weight: 700; } 
+.sub.signup1 .stepSubTitle { color: #7F7F7F; }
+.sub.signup1 .stepSubTitle span { color: #3E67EE; font-size: 16px; }
+.sub.signup1 img.step1 { display: block; margin: 30px auto 50px; }
+.sub.signup1 .homePageBox, .addBox { font-size: 14px; overflow-y: scroll; padding: 15px; color: #7F7F7F; height: 120px; border: 1px solid #d9d9d9; }
+.sub.signup1 .homePage { margin: 15px 0; }
+.sub.signup1 .agreeDiv { margin-bottom: 15px; } 
+.sub.signup1 .agreeCheckDiv.allCheck{ background: #2A4E7B; padding: 15px 0 15px 20px; color: #fff;  font-size: 14px; margin-top: 0;}
+.sub.signup1 .agreeCheckDiv.allCheck label input[type="checkbox"] + .textBox::before{ border: 1px solid #fff; }
+.sub.signup1 .agreeCheckDiv.allCheck label input[type="checkbox"] + .textBox::before { margin-right: 5px; }
+.sub.signup1 .agreeCheckDiv.allCheck label input[type="checkbox"] + .textBox { color: #fff; }
+
+
+
+@media screen and (max-width: 720px) {
+}
+
+@media screen and (max-width: 500px) {
+    .sub.signup1 .stepTitle { font-size: 18px; }
+    .sub.signup1 .stepSubTitle { font-size: 14px; }
+    .sub.signup1 img.step1 { margin: 20px auto; }
+    .sub.signup1 .step1Sec { padding: 140px 0 50px;; }
+    .sub.signup1 img.step1 { width: 200px; }
+}
+
+@media screen and (max-width: 500px)  {
+    .sub.signup1 .agreeCheckDiv.allCheck { font-size: 12px; }
+    .agreeCheckDiv label input[type="checkbox"] + .textBox { align-items: center; }
+
+
+}
+
+
+
+
+
+/* signup3.html signup2 */
+
+.sub.signup2 .step2Sec {  padding: 180px 0 80px; } 
+.sub.signup2 .stepTitleBox { color: #222; text-align: center;  } 
+.sub.signup2 .stepTitle { font-size: 20px; margin-bottom: 5px; font-weight: 700; } 
+.sub.signup2 .stepSubTitle { color: #7F7F7F; }
+.sub.signup2 .stepSubTitle span { color: #3E67EE; font-size: 16px; }
+.sub.signup2 img.step1 { display: block; margin: 30px auto 50px; }
+
+.sub.signup2 .iptBox.btnIpt { flex-direction: column; padding: 10px; margin: 0; padding: 10px 5px; }
+.sub.signup2 .signup2BtnIpt { gap: 10px; display: flex; }
+.sub.signup2 .signup2BtnBox { max-width: 580px; display: flex; gap: 1vw; margin: 0 auto;}
+.sub.signup2 .prevBtn { max-width: 180px; background: #7F7F7F; }
+.sub.signup2 .joinBtn { max-width: 380px; }
+.sub.signup2 .signup2Ipt { width: 43%;  }
+.sub.signup2 .formList .iptBox .grayBtn { background: #7F7F7F; }
+.sub.signup2 .ipt { padding: 15px; }
+.sub.signup2 .emailIpt { width: 95%; max-width: 50%; }
+.sub.signup2 .emailIpt .ipt{ flex-grow: 1; }
+.sub.signup2 .formList .iptBox .grayBtn { padding: 10px 30px; }
+.sub.signup2 .formList .iptBox .grayBformList .signup2BtnIpt button { margin-left: 10px; }
+.sub.signup2 .formList .iptBox .grayBtn.grayBtn2 { padding: 10px 16px; } 
+.sub.signuptn1 { padding: 10px 15px; }
+.sub.signup2 .formList p.signup2RedText { color: #C32F22; font-size: 14px; font-weight: 400; padding-top: 10px;}
+
+
+
+.sub.edit .signup2BtnBox { max-width: 580px; display: flex; gap: 1vw; margin: 40px auto 0;}
+.sub.edit .prevBtn { max-width: 180px; background: #7F7F7F; }
+.sub.edit .joinBtn { max-width: 380px; }
+
+@media screen and (max-width: 650px)  {
+    .sub.signup2 .emailIpt { width: 100%;}
+    .sub.signup2 .signup2Ipt { width: 100%; }
+    .sub.signup2 .emailIpt{ gap: 5px; }
+    .sub.signup2 .emailIpt { max-width: unset; width: 100%; }
+
+}
+
+@media screen and (max-width: 500px)  {
+    .sub.signup2 .ipt { padding: 10px; }
+}
+
+
+
+
+
+
+
+
+/* signup3.html signup3 */
+main.sub.signup3 {}
+.sub.signup3 .signup3Container { padding: 200px 0 100px; max-width: 550px; margin: 0 auto; text-align: center; }
+.sub.signup3 .signup3TextBox { color: #7F7F7F;}
+.sub.signup3 .signup3Text1 { font-size: 18px; font-weight: 500; word-break: keep-all; margin: 20px 0;}
+.sub.signup3 .signup3Text2 {  font-size: 16px; font-weight: 400;word-break: keep-all; letter-spacing: -4%;}
+.sub.signup3 button.signup3Check { width: 70%; padding: 15px 0; background: #2A4E7B; color: #fff; border: none; margin-top: 50px; border-radius: 10px;}
+.sub.signup3 {}
+.sub.signup3 {}
+
+@media screen and (max-width: 720px) {
+    .sub.signup3 .signup3Container { max-width: 550px; margin: 0 auto; }
+    .sub.signup3 .signup3Logo { width: 150px; }
+    .sub.signup3 .signup3Text1 { font-size: 16px; margin: 15px 0; }
+    .sub.signup3 .signup3Text2 {  font-size: 14px; }
+    .sub.signup3 button.signup3Check {  margin-top: 30px; }
+}
+
+@media screen and (max-width: 600px) {
+    .sub.signup3 .signup3Container { padding: 150px 0 80px; }
+}
+
+@media screen and (max-width: 500px) {
+    .sub.signup3 button.signup3Check { padding: 13px 0; font-size: 14px;}
+    .sub.signup3 .signup3Logo { width: 130px; }
+}
+
+/* myPayment */
+.myPayment { padding: 200px 0; color: #7F7F7F;}
+.myPayment .myPaymentTitle,
+.edit .editTitle { color: #3F6089; font-size: 36px; font-weight: 700; padding-bottom: 30px; }
+.myPayment .red,
+.edit .red { color: #C32F22; }
+.myPayment .formList {  }
+.myPayment ul.payMenuUl { display: flex; }
+.myPayment li.payMenuList { font-size: 14px;  font-weight: 400; }
+
+.sub.myPayment .table{border-top: 2px solid #D9D9D9;}
+.sub.myPayment .table > li{ display: flex; align-items: center; justify-content: center; border-bottom: 1px solid #D9D9D9; }
+.sub.myPayment .table .box{ padding: 20px 0; width:calc(100% / 5); text-align: center; }
+.sub.myPayment .table .thead{ font-size: 14px; font-weight: 400; background-color: #F7F9FA;  }
+.sub.myPayment .text99 { font-size: 18px;}
+.sub.myPayment .tbody { font-size: 18px; }
+
+.sub.myPayment .box2 { display: flex; justify-content: center; align-items: center; gap: 20px; }
+.sub.myPayment .historyBtn { font-size: 14px; font-weight: 500; padding: 12px 1.4vw; color: #fff; border-radius: 10px; background: #7F7F7F; }
+
+
+/* 반응형 */
+@media screen and (max-width: 500px) {
+    .sub.myPayment .tbody { font-size: 16px; }
+    .sub.myPayment .text99 { font-size: 16px; }
+}
+
+@media screen and (max-width: 720px) {
+    .myPayment {     padding: 27vw 0 20vw; }
+}
+
+
+@media screen and (max-width: 850px) {
+
+    .sub.myPayment .table > li.thead{ display: none; }
+    .sub.myPayment .table > li.tbody{ flex-direction: column; padding: 10px;  }
+    .sub.myPayment .table .box{ width: 100%; text-align: left; padding: 3px 0; }
+    .sub.myPayment .box2 { justify-content: flex-start; gap: 10px;}
+    .sub.myPayment .table .box1::before{ content:'- 종류 : '; }
+    .sub.myPayment .table .box2::before{ content:'- 상담신청 정보 : '; }
+    .sub.myPayment .table .box3::before{ content:'- 결제금 : '; }
+    .sub.myPayment .table .box4::before{ content:'- 내용 증명 수 : '; }
+    .sub.myPayment .table .box5::before{ content:'- 결제일 : '; }
+}
+@media screen and (max-width: 1200px) {
+    .myPayment .myPaymentTitle, .edit .editTitle { font-size: 28px; }
+    .sub.myPayment .text99 { font-size: ; }
+    .sub.myPayment .historyBtn {  padding: 10px 9px; }
+}
+
+
+
+/* edit */
+.edit { padding: 200px 0; }
+.edit .editBox { max-width: 780px; margin: 0 auto }
+.edit ul.formList { padding-top: ; }
+.edit p.editTitle {  }
+.edit .email { padding-bottom: 30px; }
+.edit .email p { color: #222; font-size: 18px; font-weight: 400; line-height: 120%; }
+.edit .formList .iptBox.btnIpt  { display: block; }
+.edit .editBtnIpt { gap: 10px; display: flex; }
+.edit .signup2RedText { color: #C32F22; font-size: 14px; font-weight: 400; padding-top: 10px; }
+.sub.edit .formList .iptBox .grayBtn { background: #7F7F7F; padding: 10px 30px;}
+.sub.edit .ipt { padding: 15px; }
+
+
+@media screen and (max-width: 720px) {
+    .myPayment .myPaymentTitle, .edit .editTitle { font-size: 24px; }
+    .sub.edit ul.formList { padding-top: 20px; }
+    .sub.edit {     padding: 27vw 0 20vw; }
+    .sub.edit .ipt { padding: 10px;}
+    .sub.edit .email p { font-size: 16px; }
+    .sub.edit .email { padding-bottom: 20px; }
+    .sub.edit .editTitle {
+        padding-bottom: 0;
+    }
+    .edit .editBtnIpt { gap: 5px; }
+}
+
+/* logout */
+/* .sub.logout.show{ opacity: 1; visibility: visible; } */
+.sub.logout .logoutDim { opacity: 0; visibility: hidden; transition: opacity 0.5s, visibility 0.5s; position: fixed; top: 0; left: 0; z-index: 10000; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); z-index: ;}
+.sub.logout.show .logoutDim { opacity: 1; visibility: visible; }
+.sub.logout .logoutBox { position: relative; top: 50%; left: 50%; transform: translate(-50%, -50%); max-width: 630px; border-radius: 20px;  text-align: center; background: #fff; padding: 100px 6.25vw 80px;}
+.sub.logout p.logoutText { padding: 20px 0 50px; color: #3F6089; font-size: 32px; font-weight: 700;}
+.sub.logout button.logoutBtn { font-size: 20px; padding: 15px 60px; border-radius: 5px; color: #fff; background: #3F6089; border: none; }
+
+@media screen and (max-width: 1300px) {
+    .sub.logout p.logoutText { font-size: 24px; padding: 1.5vw 0 3.85vw; }
+}
+
+@media screen and (max-width: 720px) {
+    .sub.logout .logoutDim {padding: 4vw;  }
+    .sub.logout button.logoutBtn { font-size: 16px; }
+    .sub.logout .logoutBox { max-width: 550px; }
+    .sub.logout p.logoutText { font-size: 20px;  }
+    .sub.logout .logoutBox { padding: 60px 6.35px 50px; }
+    .sub.logout 
+}
+@media screen and (max-width: 500px) {
+    .sub.logout button.logoutBtn { font-size: 16px; }
+    .sub.logout p.logoutText { font-size: 16px; }
+    .sub.logout button.logoutBtn {  padding: 10px 50px; border-radius: 5px; color: #fff; background: #3F6089; border: none; }
+    .sub.logout .logoutImg { width: 150px; }
+}
+
+/* 12/3 */
+/* lawInfo 섹션 */
+
+main.menu5 {  }
+main.sub.menu5 .subBannerSec  { background: url('../img/insu/menu5/menu5Bg.png') no-repeat center / cover; }
+.menu5.sub section.lawInfo { padding: 100px 0; background: #F7F9FA;}
+.menu5.sub .lawInfoContainer { display: flex; align-items: center; justify-content: space-between; }
+.menu5.sub .lawInfoTitleBox { color: #7F7F7F; font-size: 20px; font-weight: 500;  }
+.menu5.sub .lawIfoTitle { color: #3F6089; font-size: 36px; font-weight: 700;  }
+.menu5.sub .lawIfoTitle span.red { color: #C32F22; font-size: 36px;  }
+.menu5.sub .lawInfoSearchBox,
+.menu6.sub .lawInfoSearchBox { display: flex; align-items: center; position: relative; width: 38%;  background: #fff;  }
+.menu5.sub .lawInfoSearchBox input,
+.menu6.sub .lawInfoSearchBox input {  width: 100%; padding: 15px 20px;  padding-right: 50px; border: none; background: transparent;border: 1px solid #E6E6E6;}
+.menu5.sub .lawInfoSearchBox input::placeholder,
+.menu6.sub .lawInfoSearchBox input::placeholder{ color: #dedede; font-weight: 400; }
+.menu5.sub .lawInfoSearchBox input:focus,
+.menu6.sub .lawInfoSearchBox input:focus { border: none !important; -webkit-box-shadow:none !important; }
+.menu5.sub button.searchBtn,
+.menu6.sub button.searchBtn { position: absolute; right: 1px; height: calc(100% - 2px); padding: 10px; background: #fff; border: none; }
+.menu5.sub .lawInfoContainer {     }
+/* 법률정보 */
+.menu5.sub .lawInfoUl { width: calc( 100% + 20px ); margin-left: -10px; display: flex; flex-wrap: wrap;  }
+.menu5.sub .lawInfoList { width: calc(100%/3); padding: 10px;     }
+.menu5.sub .lawInfoList .listInc{ border-radius: 20px; overflow: hidden; box-shadow: 10px 10px 12px 0px rgba(0, 0, 0, 0.10); }
+.menu5.sub .lawInfoList .item { background: #c1c1c1; width: 100%; height: 230px; }
+.menu5.sub .lawInfoList .item:nth-last-of-type(1) { background: url('../img/insu/menu5/itemBg.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item:nth-last-of-type(2) { background: url('../img/insu/menu5/itemBg.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item:nth-last-of-type(3) { background: url('../img/insu/menu5/itemBg.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item:nth-last-of-type(4) { background: url('../img/insu/menu5/itemBg.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item:nth-last-of-type(5) { background: url('../img/insu/menu5/itemBg.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item:nth-last-of-type(6) { background: url('../img/insu/menu5/itemBg.png') no-repeat center / cover; } 
+/* 고객사례 */
+.menu5.sub .lawInfoList .item2:nth-last-of-type(1) { background: url('../img/insu/menu5/itemBg2.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item2:nth-last-of-type(2) { background: url('../img/insu/menu5/itemBg2.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item2:nth-last-of-type(3) { background: url('../img/insu/menu5/itemBg2.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item2:nth-last-of-type(4) { background: url('../img/insu/menu5/itemBg2.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item2:nth-last-of-type(5) { background: url('../img/insu/menu5/itemBg2.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoList .item2:nth-last-of-type(6) { background: url('../img/insu/menu5/itemBg2.png') no-repeat center / cover; } 
+.menu5.sub .lawInfoListBox { padding: 15px 20px 25px; background: #fff; }
+.menu5.sub p.lawInfoListTitle { color: #3F6089; font-weight: 500; font-size: 16px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; text-overflow: ellipsis; }
+.menu5.sub p.lawInfoListText { color: #222; font-size: 20px; font-weight: 500; margin: 10px 0 25px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; text-overflow: ellipsis;   }
+.menu5.sub .readMore { font-size: 16px; font-weight: 500; display: flex; align-items: center; gap: 7px; color: #222; }
+/* .menu5.sub .listInc {  border-radius: 20px; box-shadow: 10px 10px 12px 0px rgba(0, 0, 0, 0.10); } */
+
+@media screen and (max-width: 1250px) {
+    .menu5.sub .lawInfoUl { width: 100%;  margin: 0 auto; }
+    .menu5.sub .lawInfoList .item { height: 18vw; }
+    .menu5.sub p.lawInfoListText { font-size: 16px; }
+    .menu5.sub .lawInfoList .item {  }
+    .menu5.sub .lawInfoTitleBox { font-size: 16px; }
+    .menu5.sub .lawIfoTitle,.menu5.sub .lawIfoTitle span.red { font-size: 28px;  }
+    .menu5.sub .lawInfoContainer {     padding: 0 15px 30px; }
+
+
+}
+
+@media screen and (max-width: 720px)  {
+    .menu5.sub .lawInfoUl {   }
+    .menu5.sub .lawInfoList .item { height: 26vw; }
+    .menu5.sub .lawInfoList { width: calc(100%/2); }
+    .menu5.sub .lawInfoContainer { flex-direction: column; text-align: center; padding-bottom: 1vw;}
+    .menu5.sub .lawInfoTitleBox { padding-bottom: 10px; }
+    .menu5.sub .lawInfoSearchBox { width: 60%;   font-size: 14px;}
+    .menu5.sub p.lawInfoListText { font-size: 14px;}
+}   
+@media screen and (max-width: 500px)  {
+    .menu5.sub .lawInfoUl { max-width: 450px; }
+    .menu5.sub .lawInfoList { width: calc(100%); padding: 10px;     }
+    .menu5.sub .lawInfoList .item { height: 48vw; }
+    .menu5.sub .lawInfoContainer { padding-bottom: 20px; }
+    .menu5.sub .lawIfoTitle, .menu5.sub .lawIfoTitle span.red { font-size: 24px; }
+    .menu5.sub .lawInfoSubTitle { font-size: 14px; }
+    .menu5.sub p.lawInfoListTitle { font-size: 14px; }
+    .menu5.sub .readMore {font-size: 14px; }
+    .menu5.sub section.lawInfo { padding: 10vw 0 12vw; }
+}
+
+/* 12/3 */
+/* menu6 고객센터 - 게시판  basic섹션 */
+.menu6.sub {}
+.menu6.sub .subBannerSec { background: url('../img/insu/menu6/menu6Bg.png') no-repeat center / cover; }
+.menu6.sub .boardArti .boardBanner { text-align: start; margin-bottom: 0;}
+.menu6.sub .boardArti .boardBanner .t2 { color: #C32F22; }
+.menu6.sub .paging_box { padding: 20px 0; }
+.menu6.sub .basicBoardArti .basicList > li .item .number.on { color: #C32F22; }
+
+.menu6.sub .menu6TitleBox { display: flex; align-items: center; justify-content: space-between; margin-bottom: 50px; }
+
+@media screen and (max-width: 720px)  {
+    .menu6.sub .menu6TitleBox { flex-direction: column; }
+    .menu6.sub .lawInfoSearchBox { width: 60%;}
+    .menu6.sub .lawInfoSearchBox input { padding: 10px 10px; margin-top: 10px; font-size: 13px; }
+    .menu6.sub button.searchBtn { padding: 0; height:unset; right: 3px; top: 19px;}
+    .menu6.sub .boardArti { padding: 15vw 0 5vw; }
+    .menu6.sub .menu6TitleBox { margin-bottom: 20px; }
+}
+@media screen and (max-width: 450px)  {
+    .menu6.sub .lawInfoSearchBox { width: 80%;}
+
+}
+
+/* menu6 고객센터 - write 섹션 */
+.menu6Write.sub {  }
+.menu6Write.sub .boardWriteArti .btnWrap .boardBtn.submit { background: #C32F22; border: none; }
+.menu6Write.sub .boardArti .boardBanner .t2 { padding-bottom: 30px; }
+
+/* menu6 고객센터 - view 섹션 */
+.menu6View.sub .boardArti .boardBanner .t2 { padding-bottom: 30px; }
+.menu6View.sub .boardViewArti .commentArti .commentWriteBox .btnWrap .submitBtn { background: #C32F22; }
+
+
+/* menu1-3 99LAW 오시는 길 */
+.menu1_3.sub {  }
+.menu1_3.sub .menu1_3Guide { padding: 100px 0;  }
+.menu1_3.sub .menu1_3GuideContainer { display: flex; gap: 2.6vw; font-weight: 700; color: #222; justify-content: center;}
+.menu1_3.sub .googleMap { max-width: 660px; width: 100%; border-radius: 10px; border: 2px solid #3F6089; }
+.menu1_3.sub .googleMap iframe { width: 100%; height: 100%; display: block; border-radius: 10px; border: 2px solid #3F6089; }
+
+
+.menu1_3.sub .menu1_3GuideBox {  max-width: 480px; width: 100%;  padding-top: 50px; }
+.menu1_3.sub .menu1_3GuideTitleBox img  { padding-right: 10px;     padding-bottom: 4px; } 
+.menu1_3.sub .menu1_3GuideTitleBox {  display: flex; align-items: flex-end; padding-bottom: 20px; } 
+.menu1_3.sub .menu1_3GuideTitle { font-size: 20px; font-weight: 700; color: #222; } 
+.menu1_3.sub .guideType {  }
+.menu1_3.sub .gTitle { font-size: 20px; padding: 10px 20px; color: #fff; background: #3F6089; border-radius: 15px 15px 0px 0px;}
+.menu1_3.sub .gText { font-size: 18px; }
+.menu1_3.sub .menu1_3Office {   }
+.menu1_3.sub .gTextBox { display: flex; flex-direction: column; gap: 10px; padding: 10px 0 25px 10px; }
+
+@media screen and (max-width: 1000px)  {
+    .menu1_3.sub .menu1_3GuideContainer { align-items: center; flex-direction: column; }
+    .menu1_3.sub .googleMap { height: 360px; }
+    .menu1_3.sub .menu1_3GuideBox { max-width: 660px; padding-top: 20px; }
+}
+
+@media screen and (max-width: 720px) {
+    .menu1_3.sub .menu1_3Guide { padding: 13vw 0; }
+    .menu1_3.sub .menu1_3GuideContainer { max-width: 600px; margin: 0 auto; }
+    .menu1_3.sub .googleMap { height: 50vw; }
+    .menu1_3.sub .menu1_3GuideTitleBox img {  width: 120px; }
+    .menu1_3.sub .menu1_3GuideTitle { font-size: 18px; }
+    .menu1_3.sub .gTitle { font-size: 18px; }
+    .menu1_3.sub .gText { font-size: 16px; }
+
+}
+@media screen and (max-width: 400px) {
+    .menu1_3.sub .gTitle { font-size: 16px; padding: 8px 13px; }
+    .menu1_3.sub .gText { font-size: 14px; }
+
+}
+
+/* menu9Video 99LAW 고개센터 - 영상안내 */
+.menu6Video.sub {  }
+.menu6Video.sub .menu6VideoSec  { padding: 100px 0; }
+.menu6Video.sub .videoContainer { padding-bottom: 100px; }
+.menu6Video.sub p.videoTitle {  font-size: 36px; color: #3F6089; font-weight: 700; }
+.menu6Video.sub .videoTitleBox { display: flex; align-items: center; justify-content: space-between;}
+.menu6Video.sub span.red { color: #C32F22; font-size: 36px; font-weight: 700; }
+.menu6Video.sub .videoUl { width: calc(100% + 10px); margin-left: -5px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; padding-top: 40px; }
+.menu6Video.sub .videoList { padding: 5px; width: calc(100%/3); }
+.menu6Video.sub .videoBox { height: 220px; }
+.menu6Video.sub .videoBox iframe { width: 100%; height: 100%; }
+.menu6Video.sub p.videoText { font-size: 18px; font-weight: 700; color: #222; padding: 10px 0; }
+.menu6Video.sub .videoTitleBox2 { }
+.menu6Video.sub .videoTitleBox3 { text-align: center; }
+.menu6Video.sub .qnaTabList { padding: 80px 0; }
+
+@media screen and (max-width: 1250px) {
+    .menu6Video.sub p.videoTitle, .menu6Video.sub span.red    { font-size: 28px; }
+    .menu6Video.sub .videoUl { padding-top: 20px; }
+    .menu6Video.sub .videoList { padding: 5px; width: calc(100%/2); }
+    .menu6Video.sub .videoBox { height: 30vw; }
+    .menu6Video.sub p.videoText { font-size: 16px; }
+
+}
+
+@media screen and (max-width: 720px) {
+    .menu6Video.sub .menu6VideoSec { padding: 12vw 0; }
+    .menu6Video.sub p.videoTitle, .menu6Video.sub span.red  { font-size: 24px; }
+    .menu6Video.sub .videoTitleBox { flex-direction: column; }
+    .menu6Video.sub .videoUl { max-width: 600px; width: 100%; margin: 0 auto; }
+    .menu6Video.sub .videoList { padding: 5px; width: calc(100%); }
+    .menu6Video.sub .videoBox { height: 54vw; }
+    .menu6Video.sub p.videoText { text-align: center; }
+    .menu6Video.sub .qnaTabList { padding: 5vw 0; }
+    .menu6Video.sub .videoContainer { padding-bottom: 50px; }
+
+}
+
+@media screen and (max-width: 500px) {
+    .menu6Video.sub p.videoTitle, .menu6Video.sub span.red { font-size: 20px; }
+}
+
+/* 12/4 */
+
+/* subBannerSec 타이틀 공용임 */
+.sub.sub1 .sub1TitleBox .sub1Title p { font-size: 32px; font-weight: 400; }
+.sub.sub1 .sub1TitleBox .sub1Title strong { font-size: 32px; font-weight: 700; }
+.sub.sub1 .underline { font-size: 20px;  }
+.sub.sub1 .mobBr { font-size: 20px; }
+.sub.sub1 .sub1Title { word-break: keep-all; }
+
+
+/* 상담신청 버튼 */
+.sub1 a.btnApply {  width: 240px; display: block; font-size: 20px; font-weight: 700; padding: 20px 0; text-align: center; color: #fff; background: #C32F22; border-radius: 4px; margin: 0 auto;}
+.sub1 .menu2Part2 .btnAsk { margin: 0; margin-top: 50px; }
+
+/* menu2 99내용증명 비용안내 */
+
+.menu2.sub {  }
+/* .menu2.sub .subBannerSec { background: url('../img/jiyeon/sub/menu2/bannerBg.png') no-repeat center / cover; } */
+.menu2.sub .menu2Charge { padding: 150px 0; color: #222;}
+.menu2.sub .menu2Charge .sub1TitleBox { text-align: center; }
+.menu2.sub .menu2Charge .sub1SubText { color: #7F7F7F; font-size: 20px; font-weight: 500; }
+.menu2.sub .menu2Charge .sub1TitleText { font-size: 36px; font-weight: 700; color: #3F6089; }
+.menu2.sub .menu2Charge .sub1TitleText span.red { font-size: 36px; font-weight: 700; color: #C32F22; }
+.menu2.sub .menu2Charge .step99Ul { width: calc(100% + 20px); margin-left: -10px; display: flex; justify-content: center; gap: 1vw; padding: 60px 0 50px;}
+.menu2.sub .menu2Charge .step99List {max-width: 374px; width: 100%; text-align: center;  border-radius: 10px; overflow: hidden; box-shadow: 10px 15px 9px 0px rgba(0, 0, 0, 0.15); }
+.menu2.sub .menu2Charge .step99List .item { padding: 20px; }
+.menu2.sub .menu2Charge .stepNum { font-size: 18px; color: #fff; background: #3F6089; padding: 15px 0; }
+.menu2.sub .menu2Charge .step99Box { height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+
+
+.menu2.sub .menu2Charge p.won { font-size: 36px; font-weight: 700; color: #3F6089;}
+.menu2.sub .menu2Charge p.won::after { content: '원'; display: inline-block; font-size: 26px; margin-left: 5px;}
+.menu2.sub .menu2Charge p.text { font-size: 28px; color: #3F6089; font-weight: 700;  }
+.menu2.sub .menu2Charge span.con {display: block; color: #222; font-size: 26px; font-weight: 700; margin-top: 10px;}
+.menu2.sub .menu2Charge p.con2 { font-size: 18px; font-weight: 700; display: none;}
+.menu2.sub .menu2Charge .step992 { padding: 0 85px 0 175px; display: flex; align-items: center; justify-content: space-between;margin-bottom: 20px; }
+.menu2.sub .menu2Charge .step992 .stepLeft { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.menu2.sub .menu2Charge .step992 .stepLeftBox,
+.menu2.sub .menu2Charge .step992 .stepLeft { padding-bottom: 20px;  text-align: center;}
+.menu2.sub .menu2Charge .step992 .stepRightBox { text-align: center; }
+
+.menu2.sub .menu2Part2Box { font-weight: 700; }
+.menu2.sub .menu2Part2SubText { font-size: 16px; color: #7F7F7F; padding-bottom: 10px; }
+.menu2.sub .menu2Part2TitleText { font-size: 26px; }
+.menu2.sub .menu2Part2TitleText span { color: #3F6089; }
+.menu2.sub article.menu2Part2 { background: #F7F9FA; padding: 95px 0 40px; margin: 40px 0 90px; }
+
+.menu2.sub .menu2Askitle { font-size: 36px; font-weight: 700; color: #3F6089; text-align: center;  }
+
+.menu2.sub .menu2Part2Container { display: flex; align-items: center; justify-content: space-between; }
+.menu2.sub .menu2Part2Box {  }
+
+.menu2.sub .btnAsk2 { display: none; }
+
+
+
+/* menu2Part2 table */
+.menu2.sub table { max-width: 780px; width: 100%; background: #fff; font-weight: 500;  border-collapse: collapse; margin-bottom: 20px;border-radius: 10px; overflow: hidden; box-shadow: 10px 10px 10px 0px rgba(0, 0, 0, 0.10);}
+.menu2.sub table th { font-size: 18px; padding: 15px 0; }
+.menu2.sub table th.thMenu,
+.menu2.sub table td.thMenu { border-left: 1px solid #e4e4e4;  }
+.menu2.sub table td,
+.menu2.sub table th { border-bottom: 1px solid #e4e4e4; }
+.menu2.sub table .thMenuB { border-bottom: none; }
+.menu2.sub table tr, .menu2.sub table td { font-size: 20px; padding: 30px; text-align: center; }
+.menu2.sub .bluE { color: #3F6089; font-weight: 700; background: #000; background: rgba(35, 119, 224, 0.06);}
+.menu2.sub .bluETitle { color: #fff; background: #3F6089;}
+.menu2.sub .menu2TableTextBox {}
+.menu2.sub .tableText { font-size: 16px; color: #7f7f7f; font-weight: 500; line-height: 150%; word-break: keep-all; }
+
+@media screen and (max-width: 1250px) {
+    .menu2.sub .menu2Charge .step99Box { height: 15vw; }
+    .menu2.sub .menu2Charge .step99Ul { width: 100%; margin-left: 0; }
+    .menu2.sub .menu2Charge .step992 {   padding: 0 85px 0 175px; }
+    .menu2.sub .menu2Charge .step992 img { width: 36vw; }
+    .menu2.sub .menu2Charge .step992 .stepLeftBox { padding-bottom: 0; }
+
+    .menu2.sub .btnAsk2 { display: block; }
+    .sub1 .menu2Part2 .btnAsk { display: none; }
+    .menu2.sub.sub1 a.btnApply {  width: 180px; font-size: 16px; padding: 15px 0; }
+
+}
+
+@media screen and (max-width: 1150px) {
+
+    .menu2.sub .menu2Part2Box { padding-bottom: 30px;}
+    .menu2.sub .menu2Part2Container { flex-direction: column; }
+    .menu2.sub .menu2Part2Box { text-align: center;  }
+    .menu2.sub .menu2TableTextBox { text-align: center; padding-bottom: 50px;}
+    .menu2.sub article.menu2Part2 {     padding: 75px 0 80px; }
+}
+
+
+@media screen and (max-width: 1000px) {
+    .menu2.sub .menu2Charge p.text { font-size: 24px; }
+    .menu2.sub .menu2Charge span.con { font-size: 20px; }
+    .menu2.sub .menu2Charge p.won { font-size: 24px; }
+    .menu2.sub .menu2Charge p.won::after { font-size: 20px; }
+    .menu2.sub .menu2Part2TitleText { text-align: center;}
+    .menu2.sub .menu2Charge .step99Ul { padding: 30px 0 40px; }
+
+    .menu2.sub .menu2Charge .step992 { display: none; }
+
+    .menu2.sub .menu2Charge .step992 .stepLeft { padding-bottom: 0; }
+
+    .menu2.sub .menu2Charge span.con { margin: 10px; }
+    .menu2.sub .menu2Charge p.con2 { font-size: 16px;  display: block;}
+    .menu2.sub .menu2Askitle {     font-size: 28px; }
+
+}
+
+@media screen and (max-width: 850px) {
+    .menu2.sub .menu2Charge .step99Ul { width: 100%; flex-wrap: wrap; margin: 0 auto; }
+    .menu2.sub .menu2Charge .step99List { max-width: 300px; width: calc(100%/2); }
+    
+    .menu2.sub .menu2Part2TitleText { font-size: 20px; }
+    .menu2.sub table th { font-size: 16px; }
+
+    .menu2.sub table tr, .menu2.sub table td { font-size: 16px; }
+    .menu2.sub .tableText { font-size: 14px; }
+    .menu2.sub .step99List3 { margin-top: 20px; }
+}
+
+
+@media screen and (max-width: 650px) {
+    .menu2.sub .menu2Charge { padding: 13vw 0; }
+    .sub .subBannerSec .textBox .underline { font-size: 18px;  }
+    .menu2.sub .menu2Charge .sub1SubText { font-size: 18px; }
+    .menu2.sub .menu2Charge .sub1TitleText,
+    .menu2.sub .menu2Charge .sub1TitleText span.red { font-size: 26px; }
+
+    .menu2.sub .menu2Charge .step99Ul { gap: 20px; }
+    .menu2.sub .menu2Charge .step99List { max-width: 380px; width: calc(100%/1); }
+    .menu2.sub .menu2Charge .step99Box { height: 25vw; }
+    .menu2.sub .menu2Charge p.won { font-size: 28px; }
+    .menu2.sub .menu2Charge span.con { font-size: 24px; }
+
+    .menu2.sub .stepRightBox p.won { font-size: 20px; }
+    .menu2.sub .stepRightBox p.won::after { font-size: 20px; }
+    .menu2.sub .stepLeftBox p.won { font-size: 20px; }
+    .menu2.sub .stepLeftBox span.con { font-size: 20px; }
+    .menu2.sub .stepRightBox span.con { font-size: 20px; }
+    .menu2.sub .menu2Charge .step992 { display: none; }
+    .menu2.sub .menu2Charge .step992 .stepLeftBox { padding-bottom: 0; }
+    .menu2.sub .step99List3 { margin-top: 0; }
+
+    .menu2.sub table th{ font-size: 14px; padding: 15px 0; }
+    .menu2.sub .bluETitle{ font-size: 14px; padding: 15px 0;  }
+    .menu2.sub table td { font-size: 14px; padding: 15px 0;  }
+    
+    .menu2.sub .menu2Askitle {     font-size: 20px; }
+
+
+}
+
+
+@media screen and (max-width: 500px) { 
+    .menu2.sub.sub1 a.btnApply { width: 150px; font-size: 14px; }
+    /* .menu2.sub .menu2Charge p.text { font-size: 20px; }
+    .menu2.sub .menu2Charge span.con { font-size: 18px; }
+    .menu2.sub .menu2Charge p.won { font-size: 20px; }
+    .menu2.sub .menu2Charge p.won::after { font-size: 18px; } */
+
+    .menu2.sub .menu2Charge .sub1TitleText, .menu2.sub .menu2Charge .sub1TitleText span.red { font-size: 22px; }
+
+
+
+  
+}
+
+@media screen and (max-width: 400px) {
+    .menu2.sub table th{ padding: 3vw 0;  font-size: 3.6vw;}
+    .menu2.sub .bluETitle{ padding: 3vw 0;  font-size: 3.6vw;}
+    .menu2.sub table td { padding: 15px;  font-size: 3.2vw; padding: 3vw 2vw; }
+    .menu2.sub .menu2Charge p.con2 { font-size: 14px;  }
+    .menu2.sub .menu2Charge p.won { font-size: 6vw; }
+    .menu2.sub .menu2Charge span.con { font-size: 6vw; }
+    .menu2.sub .menu2Charge p.text { font-size: 6vw; }
+}
+
+/* menu5 법률블랫폼 법률 Q&A */
+.menu5.sub { color: #222; }
+.menu5.sub .menu5QnA {  padding: 0 80px; background: #fff; margin-top: 40px; }
+.menu5.sub a.menu5AskBtn { width: 200px;  padding: 16px 0; font-size: 20px; text-align: center; font-weight: 700; background: #3F6089; color: #fff; border-radius: 4px; }
+.menu5.sub .menu5QnAUl { }
+.menu5.sub .menu5QnAList { border-bottom: 1px solid #D9D9D9; padding: 45px 0;  }
+.menu5.sub .menu5QnAContainer {  font-weight: 500;}
+.menu5.sub .menu5QnAContainer .grey { color: #7F7F7F; }
+.menu5.sub .menu5Cate { font-size: 14px; padding-bottom: 20px; }
+.menu5.sub .menu5AskBox { display: flex; align-items: center;  }
+.menu5.sub .menu5AskTitle { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
+.menu5.sub .menu5AskBox img { margin-right: 5px; }
+.menu5.sub .menu5AskSubBox { padding: 10px 0 20px; display: flex; align-items: center; justify-content: space-between; }
+.menu5.sub .menu5AskBox .menu5AskTitle { font-size: 20px; text-overflow: ellipsis; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1;}
+.menu5.sub .menu5AskSub1 { font-size: 18px; text-overflow: ellipsis; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
+.menu5.sub .menu5AskSub2 { font-size: 14px;}
+.menu5.sub .menu5Hash { font-size: 14px; color: #3F6089; font-weight: 700;  }
+.menu5.sub .paging_box { padding: 30px 0 40px; }
+
+@media screen and (max-width: 1250px) {
+    .menu5.sub a.menu5AskBtn { width: 150px; font-size: 16px; padding: 15px 0; }
+    .menu5.sub .menu5AskSubBox { font-size: 18px; flex-direction: column; align-items: flex-start;}
+    .menu5.sub .menu5AskSub2 { font-size: 16px; padding-top: 10px; }
+    .menu5.sub .menu5AskSub1 { font-size: 18px; }
+}
+
+@media screen and (max-width: 720px) {
+    .menu5.sub .menu5AskBox .menu5AskTitle { font-size: 16px; }
+    .menu5.sub .menu5AskSub { font-size: 16px; }
+    .menu5.sub .menu5AskSub1 { font-size: 14px; }
+    .menu5.sub .menu5AskSub2 { font-size: 14px; }
+    .menu5.sub .menu5QnAList { padding: 6vw 0; }
+}
+
+@media screen and (max-width: 500px) {
+    .menu5.sub a.menu5AskBtn { width: 130px; font-size: 14px; padding: 12px 0; }
+    .menu5.sub .lawIfoTitle, .menu5.sub .lawIfoTitle span.red { font-size: 20px; }
+
+}
+@media screen and (max-width: 400px) {
+    .menu5.sub .lawInfoContainer { padding-bottom: 0; }
+    .menu5.sub .lawInfoTitleBox { padding-bottom: 10px; }
+}
+
+/* 12/5 */
+
+/* menu5 detail 상세페이지  */
+.menu5.sub .menu5QnAContainer .menu5AskSub1.grey { color: #777; }
+.menu5.sub a.menu5PrevBtn { font-size: 14px; width: 160px; padding: 10px 0; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; background: #7F7F7F; color: #fff; border-radius: 10px; }
+.menu5.sub a.menu5PrevBtn img { margin-right: 5px; }
+
+.menu5.sub .menu5A { padding-bottom: 20px; display: flex; align-items: flex-end; line-height: 140%; justify-content: space-between;}
+.menu5.sub .menu5A span.red { color: #C32F22; font-size: 40px; margin-right: 5px;}
+.menu5.sub .menu5A p.menu5AText { color: #222 ; font-size: 20px; font-weight: 500;text-overflow: ellipsis; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
+.menu5.sub .menu5QnAContainer .menu5AskSub1 { color: #222;}
+.menu5.sub .menu5QnAContainer span.red { color: #C32F22; font-size: 40px; line-height: 70%;}
+.menu5.sub .menu5QnAContainer p.grey2 {  font-size: 18px; line-height: 160%; letter-spacing: -1px; color: #777;   font-weight: 500;}
+.menu5.sub .menu5QnAContainer p.precedent { font-size: 18px; font-weight: 500; padding-top: 50px;  }
+
+.menu5.sub .menu5A .redBox { display: flex; align-items: flex-end; line-height: 140% }
+.menu5.sub .menu5QnAContainer p.grey2 { text-overflow: ellipsis; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; }
+.menu5.sub .menu5QnAContainer p.grey3 { text-overflow: ellipsis; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
+
+@media screen and (max-width: 1250px) {
+    .menu5.sub .menu5QnAContainer span.red { font-size: 30px; }
+    .menu5.sub .menu5A { flex-direction: column; align-items: flex-start; }
+    .menu5.sub .menu5QnAContainer p.grey2 br { display: none; }
+}
+
+@media screen and (max-width: 720px) {
+    .menu5.sub .menu5A p.menu5AText { font-size: 16px; }
+    .menu5.sub .menu5QnAContainer span.red { font-size: 20px; }
+    .menu5.sub .menu5A .redBox { align-items: center;}
+    .menu5.sub .menu5QnAContainer p.grey2 { font-size: 14px; }
+    .menu5.sub .menu5QnAContainer p.precedent { padding-top: 3vw; }
+    .menu5.sub .menu5A { padding-bottom: 10px; }
+    .menu5.sub a.menu5PrevBtn { margin: 0 auto; }
+    .menu5.sub section.lawInfo { padding: 10vw 0; }
+    .menu5.sub .paging_box { padding: 3vw 0 4vw; }
+    .menu5.sub .menu5QnA { margin-top: 5vw; }
+}
+
+@media screen and (max-width: 500px) {
+    .menu5.sub .menu5QnA {     padding: 0 8vw;    }
+
+
+}
+
+/* menu3 구구로소송 */
+
+.menu3.sub .lawSuitSpan { color: #7f7f7f; font-size: 16px; font-weight: 500; }
+
+@media screen and (max-width: 720px) {
+    .menu3.sub .lawSuitSpan { font-size: 14px; }
+
+}
+
+@media screen and (max-width: 500px) {
+    .menu2.sub article.menu2Part2 { padding: 8vw 0 13vw; }
+}
+
+@media screen and (max-width: 400px) {
+    .menu3.sub .lawSuitSpan { font-size: 3vw; }
+}
+
+/* menu4_1 99고소장 */
+.menu4_1.sub1 {} 
+.menu4_1.sub1 .menu4_1Arti { background: #F7F9FA; padding: 55px 0; }
+.menu4_1.sub1 .mainText { font-size: 20px; margin: 20px 0 30px; }
+.menu4_1.sub1 .mainText span.mainTextBlue { color: #3F6089; font-weight: 700; }
+.menu4_1.sub1 .Feature99 { border-radius: 10px; display: flex; align-items: center; gap: 20px; background: #fff; padding: 15px 40px 15px 15px; justify-content: center;}
+.menu4_1.sub1 .Feature99 > img { border-radius: 10px; }
+.menu4_1.sub1 .FeatureContainer99 {  }
+.menu4_1.sub1 .FeatureTitle99 { width: 200px; padding: 10px 0; border-radius: 5px; text-align: center; font-size: 20px; margin-bottom: 20px; font-weight: 500; background: #3F6089; color: #fff; }
+.menu4_1.sub1 .FeatureTitle99 strong { font-weight: 700; }
+.menu4_1.sub1 .FeatureUl99 { display: flex; flex-direction: column; gap: 20px; font-size: 16px; font-weight: 500; }
+.menu4_1.sub1 .FeatureList99Blue { flex-shrink: 0; width: fit-content; color: #3F6089; }
+.menu4_1.sub1 .FeatureList99 { display: flex; gap: 2px; }
+.menu4_1.sub1 .FeatureTitle99_1 { display: none; }
+
+
+
+@media screen and (max-width: 1250px) {
+    .menu4_1.sub1 .FeatureTitle99 { width: 180px; font-size: 20px; }
+    .menu4_1.sub1 .mainText { font-size: 18px; }
+    .menu4_1.sub1 .Feature99 {  padding: 30px 0 40px;}
+    /* .menu4_1.sub1 .FeatureTitle99_1 { display: block; margin: 0 auto; } */
+    /* .menu4_1.sub1 .FeatureTitle99_2 { display: none; } */
+    .menu4_1.sub1 .FeatureTitle99 {  }
+    .menu4_1.sub1 .Feature99 > img { width: 40%; }
+    .menu4_1.sub1 .section3 .text { font-size: 16px; }
+
+
+
+}
+
+
+@media screen and (max-width: 1050px) {
+    .menu4_1.sub1 .Feature99 > img { width: 500px; }
+    .menu4_1.sub1 .Feature99 { flex-direction: column; }
+
+    .menu4_1.sub1 .FeatureTitle99_1 { display: block; margin: 0 auto; }
+    .menu4_1.sub1 .FeatureTitle99_2 { display: none; }
+    .menu4_1.sub1 .FeatureUl99 { font-size: 16px; }
+
+}
+
+@media screen and (max-width: 720px) {
+    .menu4_1.sub1 .mainText { font-size: 16px; margin: 2vw 0 4vw }
+    .menu4_1.sub1 .mainText br { display: none; }
+    .menu4_1.sub1 .FeatureUl99 { font-size: 14px; }
+    .menu4_1.sub1 .Feature99 > img { width: 400px; }
+    .menu4_1.sub1 .section3 .text { font-size: 14px; }
+}
+
+@media screen and (max-width: 500px) {
+    .sub .mainTitle { margin-top: 0; }
+    .sub .mainSubTitle { font-size: 3.2vw; }
+    .menu4_1.sub1 .mainText { font-size: 3.2vw; }
+    .menu4_1.sub1 .FeatureTitle99 { font-size: 18px; }
+    .menu4_1.sub1 .Feature99 > img { width: 100%; height: 60vw; }
+    .menu4_1.sub1 .FeatureList99 { display: block; }
+    .menu4_1.sub1 .FeatureList99 br { display: none; }
+    .menu4_1.sub1 .Feature99 {         padding: 30px 15px 40px; }
+    .menu4_1.sub1 .FeatureList99Blue { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
+    .menu4_1.sub1 .FeatureList99Blue .dn { display: none; }
+    .menu4_1.sub1 .menu4_1Arti { padding: 5vw 0; }
+
+}
+.menu4_1.sub1 .section3 .mainTitle { color: #222; }
+.menu4_1.sub1 .section3 .text { margin-top: 10px; font-weight: 18px;  font-weight: 500; text-align: center; }
+.menu4_1.sub1 .section3 .blue { color: #3F6089; }
+.menu4_1.sub .stepPriceList .item .content .text { color: #222; }
+.menu4_1.sub.sub .stepPriceList .item .title { font-size: 20px; font-weight: 700; }
+.menu4_1.sub.sub .stepPriceList .item .title .zz { font-size: 14px; }
